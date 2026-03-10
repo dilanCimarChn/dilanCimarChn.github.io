@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DilanC ChN — Full Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=IBM+Plex+Mono:wght@300;400;500&family=Fraunces:ital,wght@0,300;0,700;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #060810;
+    --bg2: #0a0e18;
+    --surface: #0f1520;
+    --border: #1a2540;
+    --accent: #4fffb0;
+    --text: #dde6f0;
+    --muted: #526070;
+    --glow: 0 0 40px rgba(79,255,176,0.12);
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--bg); color:var(--text); font-family:'IBM Plex Mono',monospace; overflow-x:hidden; cursor:none; }
+
+  .cursor { width:10px;height:10px;background:var(--accent);border-radius:50%;position:fixed;pointer-events:none;z-index:9999;transition:transform 0.15s;mix-blend-mode:screen; }
+  .cursor-ring { width:36px;height:36px;border:1px solid var(--accent);border-radius:50%;position:fixed;pointer-events:none;z-index:9998;transition:all 0.18s ease;opacity:0.35; }
+
+  body::before { content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background-image:radial-gradient(circle at 15% 25%,rgba(79,255,176,0.05) 0%,transparent 45%),radial-gradient(circle at 85% 75%,rgba(0,170,255,0.04) 0%,transparent 45%),radial-gradient(rgba(79,255,176,0.02) 1px,transparent 1px);background-size:100% 100%,100% 100%,48px 48px; }
+
+  nav { position:fixed;top:0;left:0;right:0;z-index:200;padding:1.2rem 3rem;display:flex;justify-content:space-between;align-items:center;background:rgba(6,8,16,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,0.04); }
+  .nav-logo { font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;letter-spacing:-0.02em; }
+  .nav-logo .a { color:var(--accent); } .nav-logo .b { color:var(--text); }
+  .nav-links { display:flex;gap:2.5rem;list-style:none; }
+  .nav-links a { color:var(--muted);text-decoration:none;font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;transition:color 0.2s; }
+  .nav-links a:hover { color:var(--accent); }
+  .status-pill { display:flex;align-items:center;gap:0.5rem;padding:0.4rem 0.9rem;border:1px solid rgba(79,255,176,0.25);background:rgba(79,255,176,0.05);font-size:0.65rem;color:var(--accent);letter-spacing:0.1em; }
+  .status-dot { width:6px;height:6px;background:var(--accent);border-radius:50%;animation:pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(79,255,176,0.4)}50%{opacity:0.6;box-shadow:0 0 0 6px rgba(79,255,176,0)} }
+
+  .hero { min-height:100vh;display:grid;grid-template-columns:1fr auto;align-items:center;padding:8rem 3rem 4rem;max-width:1200px;margin:0 auto;position:relative;z-index:1;gap:4rem; }
+  .hero-eyebrow { font-size:0.68rem;color:var(--muted);letter-spacing:0.15em;text-transform:uppercase;margin-bottom:1.2rem;display:flex;align-items:center;gap:0.8rem; }
+  .hero-eyebrow::before { content:'';width:32px;height:1px;background:var(--accent); }
+  h1 { font-family:'Syne',sans-serif;font-size:clamp(3.8rem,8.5vw,8.5rem);font-weight:800;line-height:0.88;letter-spacing:-0.04em;margin-bottom:1.8rem; }
+  .l1 { color:var(--text);display:block; } .l2 { color:var(--accent);display:block; } .l3 { color:var(--muted);display:block;font-size:0.5em;letter-spacing:-0.02em; }
+  .hero-role { font-family:'Fraunces',serif;font-size:1.1rem;font-weight:300;color:var(--muted);line-height:1.75;max-width:480px;margin-bottom:2.5rem; }
+  .hero-role em { color:var(--text);font-style:normal; }
+  .hero-ctas { display:flex;gap:1rem;flex-wrap:wrap; }
+  .btn-main { padding:0.85rem 2.2rem;background:var(--accent);color:#060810;font-family:'IBM Plex Mono',monospace;font-size:0.72rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;border:none;cursor:none;transition:all 0.2s;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%); }
+  .btn-main:hover { background:#fff;transform:translateY(-2px);box-shadow:0 8px 30px rgba(79,255,176,0.3); }
+  .btn-outline { padding:0.85rem 2.2rem;background:transparent;color:var(--text);font-family:'IBM Plex Mono',monospace;font-size:0.72rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;border:1px solid var(--border);cursor:none;transition:all 0.2s; }
+  .btn-outline:hover { border-color:var(--accent);color:var(--accent); }
+
+  .hero-stack { display:flex;flex-direction:column;gap:0.55rem;min-width:195px; }
+  .stack-row { display:flex;align-items:center;gap:0.8rem;padding:0.65rem 1rem;border:1px solid var(--border);background:var(--surface);font-size:0.7rem;color:var(--muted);letter-spacing:0.04em;transition:all 0.25s;opacity:0;animation:slideR 0.5s ease forwards; }
+  .stack-row:hover { border-color:var(--accent);color:var(--accent);transform:translateX(-4px); }
+  .si { font-size:0.95rem; }
+  .stack-row:nth-child(1){animation-delay:.3s}.stack-row:nth-child(2){animation-delay:.4s}.stack-row:nth-child(3){animation-delay:.5s}.stack-row:nth-child(4){animation-delay:.6s}.stack-row:nth-child(5){animation-delay:.7s}.stack-row:nth-child(6){animation-delay:.8s}.stack-row:nth-child(7){animation-delay:.9s}
+  @keyframes slideR { from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:translateX(0)} }
+
+  .section-wrap { position:relative;z-index:1; }
+  .container { max-width:1200px;margin:0 auto;padding:6rem 3rem; }
+  .bg2 { background:var(--bg2); }
+  .section-head { display:flex;align-items:center;gap:1.2rem;margin-bottom:3.5rem; }
+  .sec-num { font-size:0.65rem;color:var(--accent);letter-spacing:0.1em; }
+  .sec-title { font-family:'Syne',sans-serif;font-size:1.9rem;font-weight:800;letter-spacing:-0.02em; }
+  .sec-line { flex:1;height:1px;background:var(--border); }
+
+  .about-grid { display:grid;grid-template-columns:3fr 2fr;gap:5rem;align-items:start; }
+  .about-text p { font-family:'Fraunces',serif;font-size:1.05rem;font-weight:300;color:var(--muted);line-height:1.85;margin-bottom:1.3rem; }
+  .about-text p em { color:var(--text);font-style:normal; }
+  .skill-clusters { display:flex;flex-direction:column;gap:1.5rem; }
+  .cluster-title { font-size:0.6rem;color:var(--accent);letter-spacing:0.15em;text-transform:uppercase;margin-bottom:0.6rem; }
+  .cluster-tags { display:flex;flex-wrap:wrap;gap:0.4rem; }
+  .tag { padding:0.3rem 0.75rem;border:1px solid var(--border);font-size:0.65rem;color:var(--muted);letter-spacing:0.05em;transition:all 0.2s; }
+  .tag:hover { border-color:var(--accent);color:var(--accent); }
+
+  .projects-grid { display:grid;grid-template-columns:repeat(12,1fr);gap:1.2rem; }
+  .pcard { background:var(--surface);border:1px solid var(--border);padding:1.8rem;position:relative;overflow:hidden;transition:all 0.3s;grid-column:span 4; }
+  .pcard.wide { grid-column:span 8; } .pcard.mid { grid-column:span 6; }
+  .pcard::after { content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--accent),transparent);transform:scaleX(0);transform-origin:left;transition:transform 0.3s; }
+  .pcard:hover { border-color:rgba(79,255,176,0.25);transform:translateY(-4px);box-shadow:var(--glow); }
+  .pcard:hover::after { transform:scaleX(1); }
+  .pcard-tag { font-size:0.6rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1rem;display:flex;align-items:center;gap:0.5rem; }
+  .ld { width:7px;height:7px;border-radius:50%;flex-shrink:0; }
+  .js{background:#f7df1e}.dart{background:#00b4ab}.py{background:#3572A5}.react{background:#61dafb}
+  .pcard-name { font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:0.7rem; }
+  .pcard-desc { font-family:'Fraunces',serif;font-size:0.88rem;font-weight:300;color:var(--muted);line-height:1.65;margin-bottom:1.2rem; }
+  .pcard-badges { display:flex;gap:0.4rem;flex-wrap:wrap; }
+  .badge { padding:0.2rem 0.6rem;background:rgba(79,255,176,0.05);border:1px solid rgba(79,255,176,0.15);font-size:0.58rem;color:var(--accent);letter-spacing:0.06em; }
+  .pcard-link { position:absolute;top:1.5rem;right:1.5rem;width:30px;height:30px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--muted);text-decoration:none;font-size:0.75rem;transition:all 0.2s; }
+  .pcard-link:hover { border-color:var(--accent);color:var(--accent); }
+
+  .services-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem; }
+  .scard { padding:2rem;border:1px solid var(--border);position:relative;overflow:hidden;transition:all 0.3s; }
+  .scard:hover { border-color:rgba(79,255,176,0.2);background:var(--surface); }
+  .scard-num { font-family:'Syne',sans-serif;font-size:3rem;font-weight:800;color:rgba(79,255,176,0.06);position:absolute;top:1rem;right:1.2rem;line-height:1; }
+  .scard-icon { font-size:1.5rem;margin-bottom:1rem; }
+  .scard-title { font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;margin-bottom:0.6rem; }
+  .scard-desc { font-family:'Fraunces',serif;font-size:0.85rem;font-weight:300;color:var(--muted);line-height:1.65; }
+
+  .contact-wrap { text-align:center;position:relative;overflow:hidden; }
+  .contact-bg { position:absolute;font-family:'Syne',sans-serif;font-size:22vw;font-weight:800;color:rgba(79,255,176,0.02);top:50%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none;user-select:none; }
+  .contact-inner { position:relative;z-index:1;max-width:600px;margin:0 auto; }
+  .contact-label { font-size:0.68rem;color:var(--accent);letter-spacing:0.2em;text-transform:uppercase;margin-bottom:1.5rem; }
+  .contact-title { font-family:'Syne',sans-serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:800;letter-spacing:-0.04em;line-height:0.9;margin-bottom:1.5rem; }
+  .contact-sub { font-family:'Fraunces',serif;font-size:1rem;font-weight:300;color:var(--muted);margin-bottom:3rem;line-height:1.6; }
+  .contact-links { display:flex;justify-content:center;gap:1.5rem;flex-wrap:wrap; }
+  .clink { display:flex;align-items:center;gap:0.5rem;color:var(--muted);text-decoration:none;font-size:0.72rem;letter-spacing:0.05em;padding-bottom:2px;border-bottom:1px solid transparent;transition:all 0.2s; }
+  .clink:hover { color:var(--accent);border-color:var(--accent); }
+
+  footer { padding:1.5rem 3rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1;font-size:0.62rem;color:var(--muted);letter-spacing:0.05em; }
+
+  .reveal { opacity:0;transform:translateY(24px);transition:opacity 0.6s ease,transform 0.6s ease; }
+  .reveal.visible { opacity:1;transform:translateY(0); }
+  .fi { opacity:0;animation:fadeUp 0.7s ease forwards; }
+  .d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}
+  @keyframes fadeUp { from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)} }
+
+  @media(max-width:900px){
+    .hero{grid-template-columns:1fr;padding:7rem 1.5rem 3rem;gap:2.5rem;}
+    .hero-stack{flex-direction:row;flex-wrap:wrap;min-width:unset;}
+    .stack-row{flex:0 0 auto;}
+    .container{padding:4rem 1.5rem;}
+    .about-grid{grid-template-columns:1fr;gap:2.5rem;}
+    .projects-grid{grid-template-columns:1fr;}
+    .pcard,.pcard.wide,.pcard.mid{grid-column:span 1;}
+    .services-grid{grid-template-columns:1fr;}
+    nav{padding:1rem 1.5rem;}
+    .nav-links{display:none;}
+    .status-pill{display:none;}
+    footer{flex-direction:column;gap:0.5rem;padding:1.5rem;text-align:center;}
+  }
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cur"></div>
+<div class="cursor-ring" id="ring"></div>
+
+<nav>
+  <div class="nav-logo"><span class="a">Dilan</span><span class="b">C ChN</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">Sobre mí</a></li>
+    <li><a href="#projects">Proyectos</a></li>
+    <li><a href="#services">Servicios</a></li>
+    <li><a href="#contact">Contacto</a></li>
+  </ul>
+  <div class="status-pill"><span class="status-dot"></span>Disponible freelance</div>
+</nav>
+
+<div style="position:relative;z-index:1;">
+<div class="hero">
+  <div>
+    <div class="hero-eyebrow fi d1">Full Stack Developer · Freelancer</div>
+    <h1 class="fi d2">
+      <span class="l1">Dilan</span>
+      <span class="l2">C ChN</span>
+      <span class="l3">dilanCimarChn</span>
+    </h1>
+    <p class="hero-role fi d3">
+      Construyo <em>aplicaciones web y móviles</em> completas — desde la base de datos hasta la interfaz.
+      Especializado en <em>React, Flutter y sistemas inteligentes</em>.
+    </p>
+    <div class="hero-ctas fi d4">
+      <a href="#projects" class="btn-main">Ver proyectos</a>
+      <a href="https://github.com/dilanCimarChn" target="_blank" class="btn-outline">GitHub ↗</a>
+    </div>
+  </div>
+  <div class="hero-stack">
+    <div class="stack-row"><span class="si">⚛️</span> React + Vite</div>
+    <div class="stack-row"><span class="si">📱</span> Flutter / Dart</div>
+    <div class="stack-row"><span class="si">🟨</span> JavaScript</div>
+    <div class="stack-row"><span class="si">🐍</span> Python</div>
+    <div class="stack-row"><span class="si">🗄️</span> MySQL / SQL</div>
+    <div class="stack-row"><span class="si">🎨</span> HTML + CSS</div>
+    <div class="stack-row"><span class="si">🔗</span> Git / GitHub</div>
+  </div>
+</div>
+</div>
+
+<section class="section-wrap" id="about">
+<div class="container">
+  <div class="section-head reveal">
+    <span class="sec-num">01</span><h2 class="sec-title">Sobre mí</h2><div class="sec-line"></div>
+  </div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>Soy desarrollador <em>Full Stack + Mobile</em> con experiencia construyendo soluciones reales de principio a fin. Trabajo activamente como <em>freelancer</em>, adaptándome a las necesidades de cada proyecto.</p>
+      <p>En el frontend uso <em>React con Vite</em> para apps web rápidas y modernas. En mobile desarrollo con <em>Flutter y Dart</em> para iOS y Android desde una sola base de código. En el backend conecto todo con <em>Python o JavaScript</em> y bases de datos <em>MySQL/SQL</em>.</p>
+      <p>También tengo experiencia en <em>sistemas inteligentes</em> — aplicando Machine Learning y NLP para crear soluciones que aprenden y se adaptan, como mi proyecto de recomendación para plataformas educativas.</p>
+    </div>
+    <div class="skill-clusters reveal">
+      <div><div class="cluster-title">Frontend</div><div class="cluster-tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">JavaScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span></div></div>
+      <div><div class="cluster-title">Mobile</div><div class="cluster-tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Cross-platform</span></div></div>
+      <div><div class="cluster-title">Backend & DB</div><div class="cluster-tags"><span class="tag">Python</span><span class="tag">Node.js</span><span class="tag">MySQL</span><span class="tag">SQL</span></div></div>
+      <div><div class="cluster-title">IA & Data</div><div class="cluster-tags"><span class="tag">Machine Learning</span><span class="tag">NLP</span><span class="tag">Clustering</span></div></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="section-wrap bg2" id="projects">
+<div class="container">
+  <div class="section-head reveal">
+    <span class="sec-num">02</span><h2 class="sec-title">Proyectos</h2><div class="sec-line"></div>
+  </div>
+  <div class="projects-grid">
+    <div class="pcard wide reveal">
+      <a href="https://github.com/dilanCimarChn/sistema-inteligente-posgrado" target="_blank" class="pcard-link">↗</a>
+      <div class="pcard-tag"><span class="ld js"></span>JavaScript · Proyecto Principal</div>
+      <div class="pcard-name">Sistema Inteligente de Posgrado</div>
+      <p class="pcard-desc">Sistema de recomendación y organización de contenidos para Moodle. Utiliza Clustering y PLN para personalizar la experiencia de cada estudiante. Proyecto full stack activo con base de datos.</p>
+      <div class="pcard-badges"><span class="badge">Machine Learning</span><span class="badge">NLP / PLN</span><span class="badge">Clustering</span><span class="badge">Moodle</span><span class="badge">Full Stack</span></div>
+    </div>
+    <div class="pcard reveal">
+      <a href="https://github.com/dilanCimarChn/emi_sist" target="_blank" class="pcard-link">↗</a>
+      <div class="pcard-tag"><span class="ld js"></span>JavaScript</div>
+      <div class="pcard-name">EMI Sist</div>
+      <p class="pcard-desc">Sistema web institucional con alta actividad de desarrollo. Gestión de datos y módulos complejos.</p>
+      <div class="pcard-badges"><span class="badge">Web App</span><span class="badge">JavaScript</span></div>
+    </div>
+    <div class="pcard mid reveal">
+      <a href="https://github.com/dilanCimarChn/ViajeSeguro" target="_blank" class="pcard-link">↗</a>
+      <div class="pcard-tag"><span class="ld js"></span>JavaScript</div>
+      <div class="pcard-name">ViajeSeguro</div>
+      <p class="pcard-desc">App de seguridad en viajes con monitoreo en tiempo real y sistema de alertas. Interfaz intuitiva y funcional.</p>
+      <div class="pcard-badges"><span class="badge">Safety App</span><span class="badge">Real-time</span><span class="badge">JavaScript</span></div>
+    </div>
+    <div class="pcard mid reveal">
+      <a href="https://github.com/dilanCimarChn/v_app" target="_blank" class="pcard-link">↗</a>
+      <div class="pcard-tag"><span class="ld dart"></span>Dart / Flutter</div>
+      <div class="pcard-name">V App</div>
+      <p class="pcard-desc">App móvil cross-platform con Flutter. iOS y Android desde una sola base de código, con UI cuidada.</p>
+      <div class="pcard-badges"><span class="badge">Flutter</span><span class="badge">iOS</span><span class="badge">Android</span></div>
+    </div>
+    <div class="pcard reveal">
+      <a href="https://github.com/dilanCimarChn/helios_app" target="_blank" class="pcard-link">↗</a>
+      <div class="pcard-tag"><span class="ld dart"></span>Dart · ★1</div>
+      <div class="pcard-name">Helios App</div>
+      <p class="pcard-desc">App móvil Dart con arquitectura limpia y componentes reutilizables.</p>
+      <div class="pcard-badges"><span class="badge">Dart</span><span class="badge">Mobile</span></div>
+    </div>
+    <div class="pcard reveal">
+      <a href="https://github.com/dilanCimarChn/siscosed" target="_blank" class="pcard-link">↗</a>
+      <div class="pcard-tag"><span class="ld py"></span>Python</div>
+      <div class="pcard-name">Siscosed</div>
+      <p class="pcard-desc">Proyecto en Python con análisis de datos y automatización de procesos backend.</p>
+      <div class="pcard-badges"><span class="badge">Python</span><span class="badge">Data</span></div>
+    </div>
+    <div class="pcard reveal">
+      <a href="https://github.com/dilanCimarChn/blog-discografias" target="_blank" class="pcard-link">↗</a>
+      <div class="pcard-tag"><span class="ld js"></span>JavaScript</div>
+      <div class="pcard-name">Blog Discografías</div>
+      <p class="pcard-desc">Blog web completo con gestión de contenido musical y frontend en JavaScript.</p>
+      <div class="pcard-badges"><span class="badge">Blog</span><span class="badge">JavaScript</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="section-wrap" id="services">
+<div class="container">
+  <div class="section-head reveal">
+    <span class="sec-num">03</span><h2 class="sec-title">Qué ofrezco</h2><div class="sec-line"></div>
+  </div>
+  <div class="services-grid">
+    <div class="scard reveal">
+      <div class="scard-num">01</div>
+      <div class="scard-icon">⚛️</div>
+      <div class="scard-title">Desarrollo Web Full Stack</div>
+      <p class="scard-desc">Apps web completas con React + Vite en el frontend, backend en Node.js o Python, y base de datos MySQL. Desde el diseño hasta el deploy.</p>
+    </div>
+    <div class="scard reveal">
+      <div class="scard-num">02</div>
+      <div class="scard-icon">📱</div>
+      <div class="scard-title">Apps Móviles</div>
+      <p class="scard-desc">Aplicaciones para iOS y Android con Flutter y Dart. Una sola base de código, rendimiento nativo, UI cuidada y lista para publicar.</p>
+    </div>
+    <div class="scard reveal">
+      <div class="scard-num">03</div>
+      <div class="scard-icon">🧠</div>
+      <div class="scard-title">Sistemas Inteligentes</div>
+      <p class="scard-desc">Integración de Machine Learning y NLP en aplicaciones reales. Recomendaciones, clasificación y análisis de datos con Python.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="section-wrap bg2 contact-wrap" id="contact">
+<div class="contact-bg">CONTACT</div>
+<div class="container">
+  <div class="contact-inner reveal">
+    <div class="contact-label">¿Tienes un proyecto?</div>
+    <h2 class="contact-title">Hablemos.</h2>
+    <p class="contact-sub">Disponible para proyectos freelance, colaboraciones y nuevas oportunidades como desarrollador full stack.</p>
+    <div class="contact-links">
+      <a href="https://github.com/dilanCimarChn" target="_blank" class="clink">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+        github.com/dilanCimarChn
+      </a>
+    </div>
+  </div>
+</div>
+</section>
+
+<footer>
+  <p>© 2026 DilanC ChN — Full Stack Developer</p>
+  <p>React · Flutter · Python · MySQL</p>
+</footer>
+
+<script>
+  const cur=document.getElementById('cur'),ring=document.getElementById('ring');
+  let mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',e=>{ mx=e.clientX;my=e.clientY;cur.style.left=mx-5+'px';cur.style.top=my-5+'px'; });
+  (function a(){ rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;ring.style.left=rx-18+'px';ring.style.top=ry-18+'px';requestAnimationFrame(a); })();
+  document.querySelectorAll('a,button,.pcard,.scard').forEach(el=>{ el.addEventListener('mouseenter',()=>{cur.style.transform='scale(2.5)';ring.style.transform='scale(1.4)';}); el.addEventListener('mouseleave',()=>{cur.style.transform='scale(1)';ring.style.transform='scale(1)';}); });
+  const obs=new IntersectionObserver(entries=>entries.forEach(e=>{ if(e.isIntersecting)e.target.classList.add('visible'); }),{threshold:0.08});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
