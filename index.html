@@ -51,8 +51,8 @@
   .hero-stack { display:flex;flex-direction:column;gap:0.55rem;min-width:195px; }
   .stack-row { display:flex;align-items:center;gap:0.8rem;padding:0.65rem 1rem;border:1px solid var(--border);background:var(--surface);font-size:0.7rem;color:var(--muted);letter-spacing:0.04em;transition:all 0.25s;opacity:0;animation:slideR 0.5s ease forwards; }
   .stack-row:hover { border-color:var(--accent);color:var(--accent);transform:translateX(-4px); }
-  .si { font-size:0.95rem; }
-  .stack-row:nth-child(1){animation-delay:.3s}.stack-row:nth-child(2){animation-delay:.4s}.stack-row:nth-child(3){animation-delay:.5s}.stack-row:nth-child(4){animation-delay:.6s}.stack-row:nth-child(5){animation-delay:.7s}.stack-row:nth-child(6){animation-delay:.8s}.stack-row:nth-child(7){animation-delay:.9s}
+  .si { font-family:'IBM Plex Mono',monospace;font-size:0.58rem;font-weight:500;color:var(--accent);background:rgba(79,255,176,0.07);border:1px solid rgba(79,255,176,0.18);padding:0.18rem 0.4rem;letter-spacing:0.03em;min-width:36px;text-align:center;flex-shrink:0; }
+  .stack-row:nth-child(1){animation-delay:.3s}.stack-row:nth-child(2){animation-delay:.4s}.stack-row:nth-child(3){animation-delay:.5s}.stack-row:nth-child(4){animation-delay:.6s}.stack-row:nth-child(5){animation-delay:.7s}.stack-row:nth-child(6){animation-delay:.8s}.stack-row:nth-child(7){animation-delay:.9s}.stack-row:nth-child(8){animation-delay:1s}
   @keyframes slideR { from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:translateX(0)} }
 
   .section-wrap { position:relative;z-index:1; }
@@ -80,7 +80,7 @@
   .pcard:hover::after { transform:scaleX(1); }
   .pcard-tag { font-size:0.6rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1rem;display:flex;align-items:center;gap:0.5rem; }
   .ld { width:7px;height:7px;border-radius:50%;flex-shrink:0; }
-  .js{background:#f7df1e}.dart{background:#00b4ab}.py{background:#3572A5}.angular{background:#dd0031}.react{background:#61dafb}
+  .js{background:#f7df1e}.dart{background:#00b4ab}.py{background:#3572A5}.angular{background:#dd0031}.react{background:#61dafb}.ts{background:#3178c6}.api{background:#4fffb0}
   .pcard-name { font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:0.7rem; }
   .pcard-desc { font-family:'Fraunces',serif;font-size:0.88rem;font-weight:300;color:var(--muted);line-height:1.65;margin-bottom:1.2rem; }
   .pcard-badges { display:flex;gap:0.4rem;flex-wrap:wrap; }
@@ -92,7 +92,7 @@
   .scard { padding:2rem;border:1px solid var(--border);position:relative;overflow:hidden;transition:all 0.3s; }
   .scard:hover { border-color:rgba(79,255,176,0.2);background:var(--surface); }
   .scard-num { font-family:'Syne',sans-serif;font-size:3rem;font-weight:800;color:rgba(79,255,176,0.06);position:absolute;top:1rem;right:1.2rem;line-height:1; }
-  .scard-icon { font-size:1.5rem;margin-bottom:1rem; }
+  .scard-icon { font-family:'IBM Plex Mono',monospace;font-size:0.7rem;font-weight:500;color:var(--accent);letter-spacing:0.08em;margin-bottom:1rem;display:inline-block;padding:0.3rem 0.6rem;border:1px solid rgba(79,255,176,0.2);background:rgba(79,255,176,0.05); }
   .scard-title { font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;margin-bottom:0.6rem; }
   .scard-desc { font-family:'Fraunces',serif;font-size:0.85rem;font-weight:300;color:var(--muted);line-height:1.65; }
 
@@ -156,8 +156,9 @@
       <span class="l3">dilanCimarChn</span>
     </h1>
     <p class="hero-role fi d3">
-      Construyo <em>aplicaciones web y móviles</em> completas — desde la base de datos hasta la interfaz.
-      Especializado en <em>Angular, React, Flutter y sistemas inteligentes</em>.
+      Construyo el <em>backend y las APIs</em> que mueven los productos — integro servicios,
+      pasarelas de pago y modelos de IA con <em>Python y JavaScript</em>.
+      También llevo el producto al <em>frontend con Angular y React</em> y a móvil con <em>Flutter</em>.
     </p>
     <div class="hero-ctas fi d4">
       <a href="#projects" class="btn-main">Ver proyectos</a>
@@ -165,14 +166,14 @@
     </div>
   </div>
   <div class="hero-stack">
-    <div class="stack-row"><span class="si">🅰️</span> Angular + TypeScript</div>
-    <div class="stack-row"><span class="si">⚛️</span> React + Vite</div>
-    <div class="stack-row"><span class="si">📱</span> Flutter / Dart</div>
-    <div class="stack-row"><span class="si">🟨</span> JavaScript</div>
-    <div class="stack-row"><span class="si">🐍</span> Python</div>
-    <div class="stack-row"><span class="si">🗄️</span> MySQL / SQL</div>
-    <div class="stack-row"><span class="si">🎨</span> HTML + CSS</div>
-    <div class="stack-row"><span class="si">🔗</span> Git / GitHub</div>
+    <div class="stack-row"><span class="si">PY</span> Python</div>
+    <div class="stack-row"><span class="si">JS/TS</span> JavaScript · TypeScript</div>
+    <div class="stack-row"><span class="si">API</span> APIs REST · Integración</div>
+    <div class="stack-row"><span class="si">NODE</span> Node.js</div>
+    <div class="stack-row"><span class="si">SQL</span> MySQL · SQL</div>
+    <div class="stack-row"><span class="si">NG</span> Angular</div>
+    <div class="stack-row"><span class="si">RX</span> React</div>
+    <div class="stack-row"><span class="si">FL</span> Flutter · Dart</div>
   </div>
 </div>
 </div>
@@ -184,15 +185,15 @@
   </div>
   <div class="about-grid">
     <div class="about-text reveal">
-      <p>Soy desarrollador <em>Full Stack + Mobile</em> con experiencia construyendo soluciones reales de principio a fin. Trabajo activamente como <em>freelancer</em>, adaptándome a las necesidades de cada proyecto.</p>
-      <p>En el frontend trabajo principalmente con <em>Angular y TypeScript</em>, y también con <em>React + Vite</em>, para apps web rápidas y modernas. En mobile desarrollo con <em>Flutter y Dart</em> para iOS y Android desde una sola base de código. En el backend conecto todo con <em>Python o JavaScript</em> y bases de datos <em>MySQL/SQL</em>.</p>
-      <p>También tengo experiencia en <em>sistemas inteligentes</em> — aplicando Machine Learning y NLP para crear soluciones que aprenden y se adaptan, como mi proyecto de recomendación para plataformas educativas.</p>
+      <p>Soy desarrollador <em>Full Stack</em> con foco en <em>backend, APIs e integraciones</em>. Trabajo activamente como <em>freelancer</em>, construyendo soluciones reales de principio a fin y conectando sistemas que necesitan hablar entre sí.</p>
+      <p>Mi terreno principal es <em>Python y JavaScript</em>: diseño <em>APIs REST</em>, webhooks y automatizaciones, e integro servicios externos como pasarelas de pago, WhatsApp y modelos de IA. Todo apoyado en bases de datos <em>MySQL/SQL</em> y Node.js.</p>
+      <p>Sobre esa base llevo el producto al frontend con <em>Angular y React</em>, y a móvil con <em>Flutter y Dart</em>. También trabajo <em>sistemas inteligentes</em> — Machine Learning y NLP aplicados a soluciones que aprenden y se adaptan.</p>
     </div>
     <div class="skill-clusters reveal">
-      <div><div class="cluster-title">Frontend</div><div class="cluster-tags"><span class="tag">Angular</span><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Vite</span><span class="tag">JavaScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span></div></div>
+      <div><div class="cluster-title">Backend · APIs · Integración</div><div class="cluster-tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">APIs REST</span><span class="tag">Webhooks</span><span class="tag">Integraciones</span><span class="tag">MySQL</span><span class="tag">SQL</span></div></div>
+      <div><div class="cluster-title">Frontend</div><div class="cluster-tags"><span class="tag">Angular</span><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Vite</span><span class="tag">HTML5</span><span class="tag">CSS3</span></div></div>
       <div><div class="cluster-title">Mobile</div><div class="cluster-tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Cross-platform</span></div></div>
-      <div><div class="cluster-title">Backend & DB</div><div class="cluster-tags"><span class="tag">Python</span><span class="tag">Node.js</span><span class="tag">MySQL</span><span class="tag">SQL</span></div></div>
-      <div><div class="cluster-title">IA & Data</div><div class="cluster-tags"><span class="tag">Machine Learning</span><span class="tag">NLP</span><span class="tag">Clustering</span></div></div>
+      <div><div class="cluster-title">IA & Data</div><div class="cluster-tags"><span class="tag">Claude API</span><span class="tag">Machine Learning</span><span class="tag">NLP</span><span class="tag">Clustering</span></div></div>
     </div>
   </div>
 </div>
@@ -205,11 +206,32 @@
   </div>
   <div class="projects-grid">
     <div class="pcard wide reveal">
+      <a href="https://github.com/dilanCimarChn/ListoPues" target="_blank" class="pcard-link">↗</a>
+      <div class="pcard-tag"><span class="ld api"></span>TypeScript · APIs e Integración · Proyecto Principal</div>
+      <div class="pcard-name">Listo Pues</div>
+      <p class="pcard-desc">Plataforma SaaS para vender y agendar por WhatsApp sin estar presente. El núcleo es de integración: WhatsApp Business API, un agente de IA con la API de Claude que cierra ventas y citas, pagos con Wallbit y agendamiento automático en Google Calendar. Full stack en Next.js con Prisma y PostgreSQL.</p>
+      <div class="pcard-badges"><span class="badge">Next.js</span><span class="badge">WhatsApp API</span><span class="badge">Claude AI</span><span class="badge">Wallbit</span><span class="badge">Google Calendar</span><span class="badge">PostgreSQL</span></div>
+    </div>
+    <div class="pcard reveal">
+      <a href="https://github.com/the-consulting-academy-tca-lapaz" target="_blank" class="pcard-link">↗</a>
+      <div class="pcard-tag"><span class="ld js"></span>JavaScript · Web</div>
+      <div class="pcard-name">The Consulting Academy</div>
+      <p class="pcard-desc">Sitio web institucional para TCA (La Paz): páginas de servicios, equipo, proyectos y contacto. Frontend en JavaScript desplegado en Firebase Hosting.</p>
+      <div class="pcard-badges"><span class="badge">Firebase</span><span class="badge">JavaScript</span><span class="badge">Web</span></div>
+    </div>
+    <div class="pcard wide reveal">
       <a href="https://github.com/dilanCimarChn/sistema-inteligente-posgrado" target="_blank" class="pcard-link">↗</a>
-      <div class="pcard-tag"><span class="ld js"></span>JavaScript · Proyecto Principal</div>
+      <div class="pcard-tag"><span class="ld py"></span>Python · JavaScript · IA</div>
       <div class="pcard-name">Sistema Inteligente de Posgrado</div>
       <p class="pcard-desc">Sistema de recomendación y organización de contenidos para Moodle. Utiliza Clustering y PLN para personalizar la experiencia de cada estudiante. Proyecto full stack activo con base de datos.</p>
       <div class="pcard-badges"><span class="badge">Machine Learning</span><span class="badge">NLP / PLN</span><span class="badge">Clustering</span><span class="badge">Moodle</span><span class="badge">Full Stack</span></div>
+    </div>
+    <div class="pcard reveal">
+      <a href="https://github.com/dilanCimarChn/siscosed" target="_blank" class="pcard-link">↗</a>
+      <div class="pcard-tag"><span class="ld py"></span>Python</div>
+      <div class="pcard-name">Siscosed</div>
+      <p class="pcard-desc">Proyecto en Python con análisis de datos y automatización de procesos backend.</p>
+      <div class="pcard-badges"><span class="badge">Python</span><span class="badge">Data</span><span class="badge">Automatización</span></div>
     </div>
     <div class="pcard reveal">
       <a href="https://github.com/dilanCimarChn/emi_sist" target="_blank" class="pcard-link">↗</a>
@@ -218,12 +240,19 @@
       <p class="pcard-desc">Sistema web institucional con alta actividad de desarrollo. Gestión de datos y módulos complejos.</p>
       <div class="pcard-badges"><span class="badge">Web App</span><span class="badge">JavaScript</span></div>
     </div>
-    <div class="pcard mid reveal">
+    <div class="pcard reveal">
       <a href="https://github.com/dilanCimarChn/ViajeSeguro" target="_blank" class="pcard-link">↗</a>
       <div class="pcard-tag"><span class="ld js"></span>JavaScript</div>
       <div class="pcard-name">ViajeSeguro</div>
       <p class="pcard-desc">App de seguridad en viajes con monitoreo en tiempo real y sistema de alertas. Interfaz intuitiva y funcional.</p>
       <div class="pcard-badges"><span class="badge">Safety App</span><span class="badge">Real-time</span><span class="badge">JavaScript</span></div>
+    </div>
+    <div class="pcard reveal">
+      <a href="https://github.com/dilanCimarChn/blog-discografias" target="_blank" class="pcard-link">↗</a>
+      <div class="pcard-tag"><span class="ld js"></span>JavaScript</div>
+      <div class="pcard-name">Blog Discografías</div>
+      <p class="pcard-desc">Blog web completo con gestión de contenido musical y frontend en JavaScript.</p>
+      <div class="pcard-badges"><span class="badge">Blog</span><span class="badge">JavaScript</span></div>
     </div>
     <div class="pcard mid reveal">
       <a href="https://github.com/dilanCimarChn/v_app" target="_blank" class="pcard-link">↗</a>
@@ -232,26 +261,12 @@
       <p class="pcard-desc">App móvil cross-platform con Flutter. iOS y Android desde una sola base de código, con UI cuidada.</p>
       <div class="pcard-badges"><span class="badge">Flutter</span><span class="badge">iOS</span><span class="badge">Android</span></div>
     </div>
-    <div class="pcard reveal">
+    <div class="pcard mid reveal">
       <a href="https://github.com/dilanCimarChn/helios_app" target="_blank" class="pcard-link">↗</a>
-      <div class="pcard-tag"><span class="ld dart"></span>Dart · ★1</div>
+      <div class="pcard-tag"><span class="ld dart"></span>Dart / Flutter</div>
       <div class="pcard-name">Helios App</div>
       <p class="pcard-desc">App móvil Dart con arquitectura limpia y componentes reutilizables.</p>
       <div class="pcard-badges"><span class="badge">Dart</span><span class="badge">Mobile</span></div>
-    </div>
-    <div class="pcard reveal">
-      <a href="https://github.com/dilanCimarChn/siscosed" target="_blank" class="pcard-link">↗</a>
-      <div class="pcard-tag"><span class="ld py"></span>Python</div>
-      <div class="pcard-name">Siscosed</div>
-      <p class="pcard-desc">Proyecto en Python con análisis de datos y automatización de procesos backend.</p>
-      <div class="pcard-badges"><span class="badge">Python</span><span class="badge">Data</span></div>
-    </div>
-    <div class="pcard reveal">
-      <a href="https://github.com/dilanCimarChn/blog-discografias" target="_blank" class="pcard-link">↗</a>
-      <div class="pcard-tag"><span class="ld js"></span>JavaScript</div>
-      <div class="pcard-name">Blog Discografías</div>
-      <p class="pcard-desc">Blog web completo con gestión de contenido musical y frontend en JavaScript.</p>
-      <div class="pcard-badges"><span class="badge">Blog</span><span class="badge">JavaScript</span></div>
     </div>
   </div>
 </div>
@@ -265,21 +280,21 @@
   <div class="services-grid">
     <div class="scard reveal">
       <div class="scard-num">01</div>
-      <div class="scard-icon">⚛️</div>
+      <div class="scard-icon">API</div>
+      <div class="scard-title">Backend, APIs e Integraciones</div>
+      <p class="scard-desc">Diseño de APIs REST, webhooks y automatizaciones con Python y JavaScript. Conecto tu sistema con pasarelas de pago, WhatsApp, calendarios y modelos de IA. Bases de datos MySQL/SQL.</p>
+    </div>
+    <div class="scard reveal">
+      <div class="scard-num">02</div>
+      <div class="scard-icon">&lt;/&gt;</div>
       <div class="scard-title">Desarrollo Web Full Stack</div>
       <p class="scard-desc">Apps web completas con Angular y TypeScript (también React + Vite) en el frontend, backend en Node.js o Python, y base de datos MySQL. Desde el diseño hasta el deploy.</p>
     </div>
     <div class="scard reveal">
-      <div class="scard-num">02</div>
-      <div class="scard-icon">📱</div>
-      <div class="scard-title">Apps Móviles</div>
-      <p class="scard-desc">Aplicaciones para iOS y Android con Flutter y Dart. Una sola base de código, rendimiento nativo, UI cuidada y lista para publicar.</p>
-    </div>
-    <div class="scard reveal">
       <div class="scard-num">03</div>
-      <div class="scard-icon">🧠</div>
-      <div class="scard-title">Sistemas Inteligentes</div>
-      <p class="scard-desc">Integración de Machine Learning y NLP en aplicaciones reales. Recomendaciones, clasificación y análisis de datos con Python.</p>
+      <div class="scard-icon">APP</div>
+      <div class="scard-title">Apps Móviles e IA</div>
+      <p class="scard-desc">Aplicaciones iOS y Android con Flutter y Dart desde una sola base de código. Y sistemas inteligentes: Machine Learning y NLP aplicados a recomendaciones, clasificación y análisis de datos.</p>
     </div>
   </div>
 </div>
@@ -304,7 +319,7 @@
 
 <footer>
   <p>© 2026 DilanC ChN — Full Stack Developer</p>
-  <p>Angular · React · Flutter · Python · MySQL</p>
+  <p>Python · JavaScript · APIs · Integración · Angular · React · Flutter</p>
 </footer>
 
 <script>
