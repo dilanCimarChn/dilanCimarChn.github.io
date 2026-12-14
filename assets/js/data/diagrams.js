@@ -9,110 +9,107 @@
  */
 
 export const DIAGRAMS = {
-  listopues: {
+  sabiduria: {
     w: 520, h: 360,
     nodes: [
-      { x: 260, y: 180, label: 'Next.js',         kind: 'core' },
-      { x:  95, y:  72, label: 'WhatsApp API',    kind: 'node' },
-      { x:  95, y: 288, label: 'Claude AI',       kind: 'ai'   },
-      { x: 425, y:  72, label: 'Wallbit',         kind: 'node' },
-      { x: 425, y: 288, label: 'Google Calendar', kind: 'node' },
-      { x: 260, y: 258, label: 'Prisma',          kind: 'node' },
-      { x: 260, y: 332, label: 'PostgreSQL',      kind: 'data' },
+      { x: 260, y: 170, label: 'Django REST',    kind: 'core' },
+      { x:  90, y:  64, label: 'React',          kind: 'node' },
+      { x:  90, y: 170, label: 'Moodle',         kind: 'node' },
+      { x: 430, y:  64, label: 'SBERT',          kind: 'ai'   },
+      { x: 430, y: 140, label: 'TF-IDF',         kind: 'ai'   },
+      { x: 430, y: 216, label: 'Clustering',     kind: 'ai'   },
+      { x: 260, y:  64, label: 'JWT',            kind: 'node' },
+      { x:  90, y: 276, label: 'OCR',            kind: 'ai'   },
+      { x: 260, y: 276, label: 'MySQL',          kind: 'data' },
+      { x: 430, y: 316, label: 'Docker + Nginx', kind: 'data' },
     ],
-    edges: [[1, 0], [0, 2], [0, 3], [0, 4], [0, 5], [5, 6]],
+    edges: [[1, 0], [2, 0], [0, 6], [0, 3], [0, 4], [0, 5], [7, 0], [0, 8], [8, 9]],
   },
 
-  tca: {
-    w: 420, h: 260,
+  transcripcion: {
+    w: 440, h: 260,
     nodes: [
-      { x: 210, y: 130, label: 'TCA',              kind: 'core' },
-      { x:  75, y:  60, label: 'Servicios',        kind: 'node' },
-      { x:  75, y: 200, label: 'Equipo',           kind: 'node' },
-      { x: 345, y:  60, label: 'Proyectos',        kind: 'node' },
-      { x: 345, y: 200, label: 'Contacto',         kind: 'node' },
-      { x: 210, y: 235, label: 'Firebase Hosting', kind: 'data' },
-    ],
-    edges: [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5]],
-  },
-
-  posgrado: {
-    w: 420, h: 270,
-    nodes: [
-      { x: 210, y: 135, label: 'Full Stack',       kind: 'core' },
-      { x:  72, y:  62, label: 'Moodle',           kind: 'node' },
-      { x: 348, y:  62, label: 'Clustering',       kind: 'ai'   },
-      { x: 348, y: 205, label: 'NLP / PLN',        kind: 'ai'   },
-      { x: 210, y: 245, label: 'Machine Learning', kind: 'ai'   },
-      { x:  72, y: 205, label: 'Base de datos',    kind: 'data' },
+      { x: 220, y: 125, label: 'FastAPI',       kind: 'core' },
+      { x:  75, y:  55, label: 'Audio',         kind: 'node' },
+      { x: 365, y:  55, label: 'WhisperX',      kind: 'ai'   },
+      { x: 365, y: 195, label: 'pyannote',      kind: 'ai'   },
+      { x:  75, y: 195, label: 'Sesiones',      kind: 'data' },
+      { x: 220, y: 232, label: 'Export Word',   kind: 'node' },
     ],
     edges: [[1, 0], [0, 2], [0, 3], [0, 4], [0, 5]],
   },
 
-  siscosed: {
-    w: 400, h: 220,
+  listopues: {
+    w: 440, h: 270,
     nodes: [
-      { x: 200, y: 110, label: 'Python',         kind: 'core' },
-      { x:  80, y:  55, label: 'Data',           kind: 'data' },
-      { x: 320, y:  55, label: 'Automatización', kind: 'node' },
-      { x: 200, y: 185, label: 'Backend',        kind: 'node' },
+      { x: 220, y: 125, label: 'Next.js',         kind: 'core' },
+      { x:  80, y:  55, label: 'WhatsApp API',    kind: 'node' },
+      { x: 360, y:  55, label: 'Agente LLM',      kind: 'ai'   },
+      { x: 360, y: 195, label: 'Google Calendar', kind: 'node' },
+      { x:  80, y: 195, label: 'Pagos',           kind: 'node' },
+      { x: 220, y: 245, label: 'Prisma + PostgreSQL', kind: 'data' },
     ],
-    edges: [[0, 1], [0, 2], [0, 3]],
+    edges: [[1, 0], [0, 2], [0, 3], [0, 4], [0, 5]],
   },
 
   emisist: {
-    w: 400, h: 220,
+    w: 420, h: 240,
     nodes: [
-      { x: 200, y: 110, label: 'Web App',          kind: 'core' },
-      { x:  78, y:  55, label: 'JavaScript',       kind: 'node' },
-      { x: 322, y:  55, label: 'Gestión de datos', kind: 'data' },
-      { x: 200, y: 185, label: 'Módulos',          kind: 'node' },
+      { x: 210, y: 115, label: 'Node.js',          kind: 'core' },
+      { x:  80, y:  50, label: 'Flutter Web',      kind: 'node' },
+      { x: 340, y:  50, label: 'Evaluación',       kind: 'node' },
+      { x:  80, y: 190, label: '30–50 docentes',   kind: 'node' },
+      { x: 340, y: 190, label: 'Servidor EMI',     kind: 'data' },
     ],
-    edges: [[0, 1], [0, 2], [0, 3]],
+    edges: [[1, 0], [0, 2], [3, 1], [0, 4]],
   },
 
-  viajeseguro: {
-    w: 400, h: 230,
+  primerpaso: {
+    w: 420, h: 240,
     nodes: [
-      { x: 200, y: 112, label: 'Safety App', kind: 'core' },
-      { x:  78, y:  52, label: 'Monitoreo',  kind: 'node' },
-      { x: 322, y:  52, label: 'Alertas',    kind: 'node' },
-      { x:  78, y: 180, label: 'Real-time',  kind: 'data' },
-      { x: 322, y: 180, label: 'JavaScript', kind: 'node' },
+      { x: 210, y: 115, label: 'Stellar',    kind: 'core' },
+      { x:  80, y:  50, label: 'Ahorro',     kind: 'node' },
+      { x: 340, y:  50, label: 'USDC',       kind: 'data' },
+      { x: 340, y: 190, label: 'Préstamo',   kind: 'node' },
+      { x:  80, y: 190, label: 'Garantía',   kind: 'data' },
     ],
-    edges: [[0, 1], [0, 2], [0, 3], [0, 4]],
+    edges: [[1, 0], [0, 2], [0, 3], [1, 4], [4, 3]],
   },
 
-  blog: {
-    w: 400, h: 210,
+  minertrace: {
+    w: 420, h: 240,
     nodes: [
-      { x: 200, y: 100, label: 'Blog',              kind: 'core' },
-      { x:  80, y:  50, label: 'JavaScript',        kind: 'node' },
-      { x: 320, y:  50, label: 'Frontend',          kind: 'node' },
-      { x: 200, y: 175, label: 'Contenido musical', kind: 'data' },
+      { x: 210, y: 115, label: 'Soroban',      kind: 'core' },
+      { x:  80, y:  50, label: 'Registro',     kind: 'node' },
+      { x: 340, y:  50, label: 'Stellar',      kind: 'data' },
+      { x:  80, y: 190, label: 'Procedencia',  kind: 'node' },
+      { x: 340, y: 190, label: 'Verificación', kind: 'node' },
+      { x: 210, y: 220, label: 'Railway',      kind: 'data' },
     ],
-    edges: [[0, 1], [0, 2], [0, 3]],
+    edges: [[1, 0], [0, 2], [3, 1], [0, 4], [0, 5]],
   },
 
-  vapp: {
-    w: 400, h: 210,
+  webxr: {
+    w: 420, h: 230,
     nodes: [
-      { x: 200, y: 100, label: 'Flutter', kind: 'core' },
-      { x:  85, y:  50, label: 'iOS',     kind: 'node' },
-      { x: 315, y:  50, label: 'Android', kind: 'node' },
-      { x: 200, y: 175, label: 'UI',      kind: 'node' },
+      { x: 210, y: 110, label: 'A-Frame / WebXR', kind: 'core' },
+      { x:  80, y:  48, label: 'Flutter',         kind: 'node' },
+      { x: 340, y:  48, label: 'Escena 3D',       kind: 'node' },
+      { x:  80, y: 180, label: 'Gamepad',         kind: 'node' },
+      { x: 340, y: 180, label: 'Cliente',         kind: 'data' },
     ],
-    edges: [[0, 1], [0, 2], [0, 3]],
+    edges: [[1, 0], [0, 2], [3, 0], [0, 4]],
   },
 
-  helios: {
-    w: 400, h: 210,
+  tca: {
+    w: 420, h: 240,
     nodes: [
-      { x: 200, y: 100, label: 'Dart',                kind: 'core' },
-      { x:  85, y:  50, label: 'Mobile',              kind: 'node' },
-      { x: 315, y:  50, label: 'Componentes',         kind: 'node' },
-      { x: 200, y: 175, label: 'Arquitectura limpia', kind: 'node' },
+      { x: 210, y: 115, label: 'Firebase',          kind: 'core' },
+      { x:  80, y:  50, label: 'Angular',           kind: 'node' },
+      { x: 340, y:  50, label: 'TypeScript',        kind: 'node' },
+      { x:  80, y: 190, label: 'Sitio institucional', kind: 'node' },
+      { x: 340, y: 190, label: 'Hosting',           kind: 'data' },
     ],
-    edges: [[0, 1], [0, 2], [0, 3]],
+    edges: [[1, 0], [2, 0], [3, 0], [0, 4]],
   },
 };

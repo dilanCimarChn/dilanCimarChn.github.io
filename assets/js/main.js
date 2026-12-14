@@ -4,6 +4,8 @@ import { initNav } from './ui/nav.js';
 import { initReveal } from './ui/reveal.js';
 import { initDiagrams } from './ui/diagrams.js';
 import { initScrollEffects } from './ui/scrollEffects.js';
+import { initSmoothScroll, initHeroIntro, initSectionScramble } from './ui/motion.js';
+import { initScrollStory } from './ui/scrollStory.js';
 
 const reducedMotion = prefersReducedMotion();
 const tier = deviceTier();
@@ -14,6 +16,12 @@ const ScrollTrigger = gsap ? window.ScrollTrigger : null;
 if (gsap) gsap.registerPlugin(ScrollTrigger);
 
 const cleanups = [];
+
+/* ---------- Movimiento global (Lenis + GSAP) ---------- */
+
+const smooth = initSmoothScroll({ gsap, ScrollTrigger, reducedMotion });
+cleanups.push(smooth.dispose);
+initHeroIntro({ gsap, reducedMotion }).then((dispose) => cleanups.push(dispose));
 
 /* ---------- Interfaz ---------- */
 
@@ -29,6 +37,8 @@ cleanups.push(
   }),
   initReveal({ reducedMotion }),
   initScrollEffects({ gsap, ScrollTrigger, reducedMotion }),
+  initSectionScramble({ gsap, ScrollTrigger, reducedMotion }),
+  initScrollStory({ gsap, ScrollTrigger, lenis: smooth.lenis, reducedMotion }),
 );
 
 initDiagrams({ reducedMotion, tier });

@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 
-const ACCENT = 0x4fffb0;
-const SIGNAL = 0x4aa8ff;
+const ACCENT = 0xeeeee9;
+const SIGNAL = 0x1ed28a;
 const GOLDEN_ANGLE = Math.PI * (3 - Math.sqrt(5));
 
 /**
@@ -53,8 +53,8 @@ export class DigitalCore {
 
   _buildInner() {
     this.innerMaterial = new THREE.MeshStandardMaterial({
-      color: 0x0a1420,
-      emissive: 0x0f6f4c,
+      color: 0x0b0c0c,
+      emissive: 0x0a6b47,
       emissiveIntensity: 0.35,
       metalness: 0.8,
       roughness: 0.22,
@@ -73,8 +73,8 @@ export class DigitalCore {
     this.shardGeometries = geometries;
 
     this.shardMaterial = new THREE.MeshStandardMaterial({
-      color: 0x101a26,
-      emissive: 0x0d5c40,
+      color: 0x121413,
+      emissive: 0x1a1c1b,
       emissiveIntensity: 0.18,
       metalness: 0.85,
       roughness: 0.25,

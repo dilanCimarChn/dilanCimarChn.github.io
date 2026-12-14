@@ -34,7 +34,7 @@ export class TechNodes {
     const color = new THREE.Color(data.color);
 
     const material = new THREE.MeshStandardMaterial({
-      color: 0x0d1522,
+      color: 0x121413,
       emissive: color,
       emissiveIntensity: 0.4,
       metalness: 0.7,

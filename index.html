@@ -3,24 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DilanC ChN — Full Stack Developer · Backend, APIs e Integraciones</title>
-<meta name="description" content="Desarrollador Full Stack freelance. Backend, APIs REST e integraciones con Python y JavaScript — pasarelas de pago, WhatsApp y modelos de IA. Frontend con Angular y React, móvil con Flutter.">
-<meta name="author" content="DilanC ChN">
-<meta name="theme-color" content="#060810">
+<title>Dilan Choque — Ingeniero de Sistemas · Full Stack, Backend e IA</title>
+<meta name="description" content="Dilan Cimar Choque Nina, Ingeniero de Sistemas en La Paz, Bolivia. Desarrollo Full Stack, backend e IA: APIs REST, integraciones y aplicaciones con Python, Django, FastAPI, React, TypeScript y Node.js.">
+<meta name="author" content="Dilan Cimar Choque Nina">
+<meta name="theme-color" content="#050505">
 <link rel="canonical" href="https://dilancimarchn.github.io/">
 
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="DilanC ChN">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Dilan Choque">
 <meta property="og:url" content="https://dilancimarchn.github.io/">
-<meta property="og:title" content="DilanC ChN — Full Stack Developer">
-<meta property="og:description" content="Conecto sistemas. Backend, APIs e integraciones con Python y JavaScript. Frontend con Angular y React, móvil con Flutter, IA con Claude API.">
+<meta property="og:title" content="Dilan Choque — Full Stack, Backend e IA">
+<meta property="og:description" content="Ingeniero de Sistemas. APIs, integraciones e IA aplicada con Python, Django, FastAPI, React y Node.js. La Paz, Bolivia.">
 <meta property="og:image" content="https://dilancimarchn.github.io/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DilanC ChN — Full Stack Developer">
-<meta name="twitter:description" content="Conecto sistemas. Backend, APIs e integraciones con Python y JavaScript.">
+<meta name="twitter:title" content="Dilan Choque — Full Stack, Backend e IA">
+<meta name="twitter:description" content="APIs, integraciones e IA aplicada con Python, Django, FastAPI, React y Node.js.">
 <meta name="twitter:image" content="https://dilancimarchn.github.io/assets/img/og.png">
 
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=IBM+Plex+Mono:wght@300;400;500&family=Fraunces:ital,wght@0,300;0,700;1,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/main.css">
 <script>document.documentElement.classList.add('js-ready');</script>
 
@@ -37,13 +37,20 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "DilanC ChN",
+  "name": "Dilan Cimar Choque Nina",
   "alternateName": "dilanCimarChn",
   "url": "https://dilancimarchn.github.io/",
-  "jobTitle": "Full Stack Developer",
-  "description": "Desarrollador Full Stack freelance especializado en backend, APIs e integraciones.",
-  "sameAs": ["https://github.com/dilanCimarChn"],
-  "knowsAbout": ["Python", "JavaScript", "TypeScript", "APIs REST", "Node.js", "MySQL", "Angular", "React", "Flutter", "Dart", "Machine Learning", "NLP"]
+  "email": "mailto:dilancimarchn@gmail.com",
+  "jobTitle": "Ingeniero de Sistemas — Desarrollador Full Stack, Backend e IA",
+  "address": { "@type": "PostalAddress", "addressLocality": "La Paz", "addressCountry": "BO" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Escuela Militar de Ingeniería (EMI)" },
+  "award": "1.er lugar, Ideatón Stellar Bolivia 2026 — Finanzas para Todos",
+  "hasCredential": "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
+  "sameAs": [
+    "https://github.com/dilanCimarChn",
+    "https://www.linkedin.com/in/dilan-cimar-choque-nina-developer/"
+  ],
+  "knowsAbout": ["Python", "Django", "FastAPI", "Node.js", "TypeScript", "React", "Next.js", "Angular", "Flutter", "APIs REST", "MySQL", "PostgreSQL", "Docker", "LLM", "NLP", "Stellar"]
 }
 </script>
 </head>
@@ -51,19 +58,32 @@
 
 <a class="skip-link" href="#main">Saltar al contenido</a>
 
-<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+<div class="hud" id="hud" aria-hidden="true">
+  <span class="hud__pct">000%</span>
+  <span class="hud__rail"><span class="hud__fill"></span></span>
+  <span class="hud__section">Inicio</span>
+</div>
+
+<div class="cursor is-hidden" id="cursor" aria-hidden="true">
+  <canvas class="cursor__trail"></canvas>
+  <span class="cursor__frame"><i class="cursor__corner cursor__corner--tl"></i><i class="cursor__corner cursor__corner--tr"></i><i class="cursor__corner cursor__corner--bl"></i><i class="cursor__corner cursor__corner--br"></i></span>
+  <span class="cursor__dot"></span>
+  <span class="cursor__read"></span>
+</div>
 
 <header class="nav" id="nav">
-  <a class="nav__logo" href="#hero" aria-label="Inicio — DilanC ChN"><span class="nav__logo-a">Dilan</span><span class="nav__logo-b">C ChN</span></a>
+  <a class="nav__logo" data-magnetic data-cursor="inicio" href="#hero" aria-label="Inicio — Dilan Choque"><span class="nav__logo-a">Dilan</span><span class="nav__logo-b">Choque</span></a>
 
   <nav class="nav__menu" id="nav-menu" aria-label="Navegación principal">
     <ul class="nav__links">
       <li><a href="#about" data-nav-link>Sobre mí</a></li>
+      <li><a href="#experience" data-nav-link>Experiencia</a></li>
       <li><a href="#projects" data-nav-link>Proyectos</a></li>
       <li><a href="#services" data-nav-link>Servicios</a></li>
       <li><a href="#contact" data-nav-link>Contacto</a></li>
     </ul>
-    <p class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span>Disponible freelance</p>
+    <p class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span>Disponible para proyectos</p>
   </nav>
 
   <button class="nav__toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
@@ -76,40 +96,40 @@
 <main id="main">
 
   <div class="hero-pin" id="hero-pin">
-    <section class="hero" id="hero">
+    <section class="hero" id="hero" data-hud="Inicio">
       <div class="hero__copy">
-        <p class="eyebrow hero__eyebrow">Full Stack Developer · Freelancer</p>
+        <p class="eyebrow hero__eyebrow">Ingeniero de Sistemas en La Paz, Bolivia</p>
         <h1 class="hero__title">
           <span class="hero__title-a">Dilan</span>
-          <span class="hero__title-b">C ChN</span>
+          <span class="hero__title-b">Choque</span>
           <span class="hero__title-c">dilanCimarChn</span>
         </h1>
         <p class="hero__role">
-          Construyo el <em>backend y las APIs</em> que mueven los productos — integro servicios,
-          pasarelas de pago y modelos de IA con <em>Python y JavaScript</em>.
-          También llevo el producto al <em>frontend con Angular y React</em> y a móvil con <em>Flutter</em>.
+          Desarrollador <em>Full Stack, backend e IA</em>. Construyo APIs REST, integraciones y
+          aplicaciones con <em>Python, Django, FastAPI y Node.js</em>, y llevo el producto al
+          frontend con <em>React y TypeScript</em>.
         </p>
         <div class="hero__ctas">
-          <a href="#projects" class="btn btn--solid" data-nav-link>Ver proyectos</a>
-          <a href="https://github.com/dilanCimarChn" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="#projects" class="btn btn--solid" data-magnetic data-cursor="bajar" data-nav-link>Ver proyectos</a>
+          <a href="https://www.linkedin.com/in/dilan-cimar-choque-nina-developer/" target="_blank" rel="noopener noreferrer" data-magnetic data-cursor="linkedin ↗" class="btn btn--ghost">LinkedIn <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
       <div class="hero__phases" id="hero-phases" aria-hidden="true">
         <article class="phase" data-phase="1">
           <p class="phase__index">Fase 01 — Núcleo</p>
-          <h2 class="phase__title">Backend · APIs · Integración</h2>
-          <p class="phase__text">Python, Node.js y SQL sostienen el sistema. Las APIs REST y los webhooks son las líneas que lo conectan todo.</p>
+          <h2 class="phase__title">Backend, APIs e integración</h2>
+          <p class="phase__text">Python, Django, FastAPI y Node.js sobre MySQL y PostgreSQL. APIs REST, webhooks y autenticación JWT conectan cada pieza.</p>
         </article>
         <article class="phase" data-phase="2">
           <p class="phase__index">Fase 02 — Expansión</p>
-          <h2 class="phase__title">IA · Frontend · Mobile</h2>
-          <p class="phase__text">La Claude API, Angular, React y Flutter llevan ese sistema hasta las manos del usuario.</p>
+          <h2 class="phase__title">IA y producto</h2>
+          <p class="phase__text">Agentes con LLM, búsqueda semántica y transcripción de voz, servidos a interfaces en React, TypeScript, Angular y Flutter.</p>
         </article>
         <article class="phase" data-phase="3">
           <p class="phase__index">Fase 03 — Integración</p>
-          <h2 class="phase__title">Todo conectado</h2>
-          <p class="phase__text">Un solo producto. Muchas piezas hablando entre sí, de principio a fin.</p>
+          <h2 class="phase__title">En producción</h2>
+          <p class="phase__text">Desplegado con Docker, Nginx y Firebase. Un sistema que usan docentes reales, de principio a fin.</p>
         </article>
       </div>
 
@@ -120,15 +140,14 @@
         <div class="core-fallback" id="core-fallback" hidden>
           <p class="core-fallback__title">Stack</p>
           <ul class="core-fallback__list">
-            <li><span class="chip">PY</span> Python</li>
+            <li><span class="chip">PY</span> Python · Django · FastAPI</li>
             <li><span class="chip">JS/TS</span> JavaScript · TypeScript</li>
-            <li><span class="chip">API</span> APIs REST · Integración</li>
-            <li><span class="chip">NODE</span> Node.js</li>
-            <li><span class="chip">SQL</span> MySQL · SQL</li>
-            <li><span class="chip">NG</span> Angular</li>
-            <li><span class="chip">RX</span> React</li>
+            <li><span class="chip">API</span> APIs REST · Webhooks · JWT</li>
+            <li><span class="chip">NODE</span> Node.js · Next.js</li>
+            <li><span class="chip">SQL</span> MySQL · PostgreSQL</li>
+            <li><span class="chip">RX</span> React · Angular</li>
             <li><span class="chip">FL</span> Flutter · Dart</li>
-            <li><span class="chip">AI</span> Machine Learning · NLP</li>
+            <li><span class="chip">AI</span> LLM · NLP · Speech</li>
           </ul>
         </div>
       </div>
@@ -142,7 +161,8 @@
     <span class="connector__label">Esto es lo que hago</span>
   </div>
 
-  <section class="section" id="about">
+  <!-- ===================== Sobre mí ===================== -->
+  <section class="section" id="about" data-hud="Sobre mí">
     <div class="shell">
       <div class="section__head" data-reveal>
         <span class="section__num">01</span>
@@ -151,24 +171,24 @@
       </div>
 
       <div class="about">
-        <div class="about__text">
-          <p data-reveal-text>Soy desarrollador <em>Full Stack</em> con foco en <em>backend, APIs e integraciones</em>. Trabajo activamente como <em>freelancer</em>, construyendo soluciones reales de principio a fin y conectando sistemas que necesitan hablar entre sí.</p>
-          <p data-reveal-text>Mi terreno principal es <em>Python y JavaScript</em>: diseño <em>APIs REST</em>, webhooks y automatizaciones, e integro servicios externos como pasarelas de pago, WhatsApp y modelos de IA. Todo apoyado en bases de datos <em>MySQL/SQL</em> y Node.js.</p>
-          <p data-reveal-text>Sobre esa base llevo el producto al frontend con <em>Angular y React</em>, y a móvil con <em>Flutter y Dart</em>. También trabajo <em>sistemas inteligentes</em> — Machine Learning y NLP aplicados a soluciones que aprenden y se adaptan.</p>
+        <div class="about__text block" data-spot>
+          <p data-scrub-text>Soy <em>Ingeniero de Sistemas titulado</em> por la Escuela Militar de Ingeniería y trabajo como <em>desarrollador freelance</em> desde enero de 2025, construyendo aplicaciones y servicios para clientes.</p>
+          <p data-scrub-text>Mi terreno es el <em>backend y la integración</em>: APIs REST, webhooks y conexiones con WhatsApp, calendarios, pagos y <em>modelos de lenguaje</em>. Trabajo con Python, Django, FastAPI y Node.js, y automatizo flujos con n8n y Make.</p>
+          <p data-scrub-text>Sobre esa base llevo el producto al frontend con <em>React y TypeScript</em>. Participé en un <em>sistema institucional en producción</em> que usan entre 30 y 50 docentes de la EMI.</p>
         </div>
 
         <aside class="about__aside" aria-label="Datos">
           <dl class="facts">
-            <div class="fact" data-reveal>
-              <dt class="fact__label">Proyectos publicados</dt>
-              <dd class="fact__value" data-count="9">9</dd>
+            <div class="fact" data-spot data-reveal>
+              <dt class="fact__label">Docentes usan un sistema que desarrollé, en producción</dt>
+              <dd class="fact__value">30–50</dd>
+            </div>
+            <div class="fact" data-spot data-reveal>
+              <dt class="fact__label">Lugar en el Ideatón Stellar Bolivia 2026, Finanzas para Todos</dt>
+              <dd class="fact__value">1.º</dd>
             </div>
             <div class="fact" data-reveal>
-              <dt class="fact__label">Lenguajes en producción</dt>
-              <dd class="fact__value" data-count="5">5</dd>
-            </div>
-            <div class="fact" data-reveal>
-              <dt class="fact__label">Estado</dt>
+              <dt class="fact__label">Desde La Paz, remoto</dt>
               <dd class="fact__value fact__value--text">Freelance</dd>
             </div>
           </dl>
@@ -176,50 +196,146 @@
       </div>
 
       <div class="stack" id="stack">
-        <p class="eyebrow stack__eyebrow" data-reveal>Estas son mis herramientas</p>
+        <p class="eyebrow stack__eyebrow" data-reveal>Herramientas con las que trabajo</p>
         <div class="stack__grid">
-          <section class="cluster" data-reveal>
-            <h3 class="cluster__title">Backend · APIs · Integración</h3>
+          <section class="cluster" data-spot>
+            <h3 class="cluster__title">Backend, APIs e integración</h3>
             <ul class="cluster__tags">
               <li class="tag" data-tech="python">Python</li>
-              <li class="tag" data-tech="js">JavaScript</li>
+              <li class="tag" data-tech="django">Django</li>
+              <li class="tag" data-tech="python">FastAPI</li>
               <li class="tag" data-tech="node">Node.js</li>
               <li class="tag" data-tech="api">APIs REST</li>
               <li class="tag" data-tech="api">Webhooks</li>
-              <li class="tag" data-tech="api">Integraciones</li>
+              <li class="tag" data-tech="api">JWT</li>
               <li class="tag" data-tech="sql">MySQL</li>
-              <li class="tag" data-tech="sql">SQL</li>
+              <li class="tag" data-tech="sql">PostgreSQL</li>
+              <li class="tag" data-tech="sql">Prisma</li>
             </ul>
           </section>
-          <section class="cluster" data-reveal>
-            <h3 class="cluster__title">Frontend</h3>
+          <section class="cluster" data-spot>
+            <h3 class="cluster__title">Frontend y móvil</h3>
             <ul class="cluster__tags">
-              <li class="tag" data-tech="angular">Angular</li>
-              <li class="tag" data-tech="js">TypeScript</li>
               <li class="tag" data-tech="react">React</li>
-              <li class="tag" data-tech="react">Vite</li>
-              <li class="tag">HTML5</li>
-              <li class="tag">CSS3</li>
-            </ul>
-          </section>
-          <section class="cluster" data-reveal>
-            <h3 class="cluster__title">Mobile</h3>
-            <ul class="cluster__tags">
+              <li class="tag" data-tech="js">TypeScript</li>
+              <li class="tag" data-tech="react">Next.js</li>
+              <li class="tag" data-tech="js">Angular</li>
               <li class="tag" data-tech="flutter">Flutter</li>
-              <li class="tag" data-tech="flutter">Dart</li>
-              <li class="tag" data-tech="flutter">Cross-platform</li>
+              <li class="tag">A-Frame / WebXR</li>
             </ul>
           </section>
-          <section class="cluster" data-reveal>
-            <h3 class="cluster__title">IA &amp; Data</h3>
+          <section class="cluster" data-spot>
+            <h3 class="cluster__title">IA y datos</h3>
             <ul class="cluster__tags">
-              <li class="tag" data-tech="ai">Claude API</li>
-              <li class="tag" data-tech="ai">Machine Learning</li>
-              <li class="tag" data-tech="ai">NLP</li>
+              <li class="tag" data-tech="ai">LLM</li>
+              <li class="tag" data-tech="ai">SBERT</li>
+              <li class="tag" data-tech="ai">TF-IDF</li>
               <li class="tag" data-tech="ai">Clustering</li>
+              <li class="tag" data-tech="ai">WhisperX</li>
+              <li class="tag" data-tech="ai">pyannote</li>
+              <li class="tag" data-tech="ai">OCR</li>
+              <li class="tag" data-tech="ai">Azure AI</li>
+            </ul>
+          </section>
+          <section class="cluster" data-spot>
+            <h3 class="cluster__title">Despliegue y automatización</h3>
+            <ul class="cluster__tags">
+              <li class="tag">Docker</li>
+              <li class="tag">Docker Compose</li>
+              <li class="tag">Nginx</li>
+              <li class="tag">Ubuntu Server</li>
+              <li class="tag">Firebase</li>
+              <li class="tag">Railway</li>
+              <li class="tag">n8n</li>
+              <li class="tag">Make</li>
+            </ul>
+          </section>
+          <section class="cluster" data-spot>
+            <h3 class="cluster__title">Web3</h3>
+            <ul class="cluster__tags">
+              <li class="tag">Stellar</li>
+              <li class="tag">Soroban</li>
+              <li class="tag">USDC</li>
             </ul>
           </section>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="connector" data-connector aria-hidden="true">
+    <span class="connector__line"></span>
+    <span class="connector__label">Dónde lo he hecho</span>
+  </div>
+
+  <!-- ===================== Experiencia (losa blanca) ===================== -->
+  <section class="section section--light" id="experience" data-hud="Experiencia">
+    <div class="shell">
+      <div class="section__head" data-reveal>
+        <span class="section__num">02</span>
+        <h2 class="section__title">Experiencia</h2>
+        <span class="section__rule"></span>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__rail" aria-hidden="true"><span class="timeline__fill"></span></li>
+        <li class="job" data-reveal>
+          <p class="job__when"><time datetime="2025-01">Ene 2025</time> – Presente</p>
+          <div class="job__body">
+            <h3 class="job__role">Desarrollador Freelance — Full Stack, Backend e IA</h3>
+            <p class="job__org">Independiente, remoto</p>
+            <ul class="job__points">
+              <li>Aplicaciones y servicios para clientes: APIs REST, webhooks e integraciones con WhatsApp, calendarios y modelos de lenguaje.</li>
+              <li>Experiencia inmobiliaria interactiva con Flutter, A-Frame/WebXR y control por gamepad; demo entregada al cliente.</li>
+              <li>Automatización de flujos de trabajo con n8n y Make.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job" data-reveal>
+          <p class="job__when"><time datetime="2025-06">Jun 2025</time> – <time datetime="2026-07">Jul 2026</time></p>
+          <div class="job__body">
+            <h3 class="job__role">Desarrollador de software</h3>
+            <p class="job__org">The Consulting Academy (TCA La Paz)</p>
+            <ul class="job__points">
+              <li>Empecé como Project Lead en la etapa de admisión y pasé a desarrollar software en proyectos de consultoría.</li>
+              <li>Migré el sitio institucional a Firebase Hosting y participé en una solución interna con Angular, TypeScript y Firebase.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job" data-reveal>
+          <p class="job__when"><time datetime="2024">2024</time></p>
+          <div class="job__body">
+            <h3 class="job__role">Pasante — Desarrollador de Software</h3>
+            <p class="job__org">EMI, Ingeniería de Sistemas</p>
+            <ul class="job__points">
+              <li>Sistema de gestión docente con Flutter Web y Node.js, hoy en producción en servidores institucionales.</li>
+              <li>Lo usan entre 30 y 50 docentes durante dos ciclos de evaluación al año.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+
+      <div class="creds">
+        <article class="cred cred--award">
+          <p class="cred__kind">Premio</p>
+          <h3 class="cred__title">1.er lugar, Ideatón Stellar Bolivia 2026</h3>
+          <p class="cred__text">Categoría «Finanzas para Todos», con PrimerPaso.</p>
+        </article>
+        <article class="cred">
+          <p class="cred__kind">Certificación</p>
+          <h3 class="cred__title">Microsoft Certified: Azure AI Apps and Agents Developer Associate</h3>
+          <p class="cred__text">Octubre 2026.</p>
+        </article>
+        <article class="cred">
+          <p class="cred__kind">Formación</p>
+          <h3 class="cred__title">Ingeniería de Sistemas, EMI La Paz</h3>
+          <p class="cred__text">2021 – 2026, titulado. Becario del Aspire Leaders Program (Aspire Institute, 2026).</p>
+        </article>
+        <article class="cred">
+          <p class="cred__kind">Comunidad</p>
+          <h3 class="cred__title">Stellar Élite Bolivia</h3>
+          <p class="cred__text">Seleccionado entre 50 desarrolladores. Coordiné los laboratorios del AWS Community Day Bolivia 2026 y participo en GDG La Paz.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -229,27 +345,26 @@
     <span class="connector__label">Esto es lo que he construido</span>
   </div>
 
-  <section class="section section--alt" id="projects">
+  <!-- ===================== Proyectos ===================== -->
+  <section class="section" id="projects" data-hud="Proyectos">
     <div class="shell">
       <div class="section__head" data-reveal>
-        <span class="section__num">02</span>
+        <span class="section__num">03</span>
         <h2 class="section__title">Proyectos</h2>
         <span class="section__rule"></span>
       </div>
     </div>
 
     <div class="shell">
-      <article class="project project--featured" data-project>
+      <article class="project project--featured" data-project data-spot>
         <p class="project__index" aria-hidden="true">01</p>
-        <figure class="project__visual" data-diagram="listopues" aria-hidden="true"></figure>
+        <figure class="project__visual" data-diagram="sabiduria" aria-hidden="true"></figure>
         <div class="project__body" data-reveal>
-          <p class="project__meta"><span class="dot dot--api" aria-hidden="true"></span>TypeScript · APIs e Integración · Proyecto Principal</p>
-          <h3 class="project__title">
-            <a class="project__link" href="https://github.com/dilanCimarChn/ListoPues" target="_blank" rel="noopener noreferrer">Listo Pues<span class="project__arrow" aria-hidden="true">↗</span></a>
-          </h3>
-          <p class="project__desc">Plataforma SaaS para vender y agendar por WhatsApp sin estar presente. El núcleo es de integración: WhatsApp Business API, un agente de IA con la API de Claude que cierra ventas y citas, pagos con Wallbit y agendamiento automático en Google Calendar. Full stack en Next.js con Prisma y PostgreSQL.</p>
+          <p class="project__meta"><span class="dot dot--py" aria-hidden="true"></span>Django · React · MySQL · Docker — 2025–2026</p>
+          <h3 class="project__title">SabidurIA</h3>
+          <p class="project__desc">Búsqueda académica inteligente para Moodle. Interfaz en React, APIs con Django REST y autenticación JWT; búsqueda semántica con SBERT, TF-IDF y clustering. Procesa documentos con OCR y modelos locales, y corre en Ubuntu Server con Docker Compose y Nginx.</p>
           <ul class="project__tech">
-            <li>Next.js</li><li>WhatsApp API</li><li>Claude AI</li><li>Wallbit</li><li>Google Calendar</li><li>PostgreSQL</li>
+            <li>Django REST</li><li>React</li><li>SBERT</li><li>OCR</li><li>Docker Compose</li><li>Nginx</li>
           </ul>
         </div>
       </article>
@@ -258,143 +373,169 @@
         <article class="project" data-project>
           <p class="project__index" aria-hidden="true">02</p>
           <div class="project__body" data-reveal>
-            <p class="project__meta"><span class="dot dot--js" aria-hidden="true"></span>JavaScript · Web</p>
-            <h3 class="project__title">
-              <a class="project__link" href="https://github.com/the-consulting-academy-tca-lapaz" target="_blank" rel="noopener noreferrer">The Consulting Academy<span class="project__arrow" aria-hidden="true">↗</span></a>
-            </h3>
-            <p class="project__desc">Sitio web institucional para TCA (La Paz): páginas de servicios, equipo, proyectos y contacto. Frontend en JavaScript desplegado en Firebase Hosting.</p>
-            <ul class="project__tech"><li>Firebase</li><li>JavaScript</li><li>Web</li></ul>
+            <p class="project__meta"><span class="dot dot--py" aria-hidden="true"></span>Python · IA — 2026, en curso</p>
+            <h3 class="project__title">Transcripción automática de audiencias</h3>
+            <p class="project__desc">Aplicación web que transcribe audios extensos, separa hablantes, gestiona sesiones y exporta a Word. En conversaciones para un piloto en el ámbito jurídico.</p>
+            <ul class="project__tech"><li>FastAPI</li><li>WhisperX</li><li>pyannote</li><li>Export a Word</li></ul>
           </div>
-          <figure class="project__visual" data-diagram="tca" aria-hidden="true"></figure>
+          <figure class="project__visual" data-diagram="transcripcion" aria-hidden="true"></figure>
         </article>
 
         <article class="project" data-project>
           <p class="project__index" aria-hidden="true">03</p>
           <div class="project__body" data-reveal>
-            <p class="project__meta"><span class="dot dot--py" aria-hidden="true"></span>Python · JavaScript · IA</p>
+            <p class="project__meta"><span class="dot dot--api" aria-hidden="true"></span>TypeScript · Integraciones — 2025</p>
             <h3 class="project__title">
-              <a class="project__link" href="https://github.com/dilanCimarChn/sistema-inteligente-posgrado" target="_blank" rel="noopener noreferrer">Sistema Inteligente de Posgrado<span class="project__arrow" aria-hidden="true">↗</span></a>
+              <a class="project__link" data-cursor="ver repo ↗" href="https://github.com/dilanCimarChn/ListoPues" target="_blank" rel="noopener noreferrer">Agente de ventas por WhatsApp<span class="project__arrow" aria-hidden="true">↗</span></a>
             </h3>
-            <p class="project__desc">Sistema de recomendación y organización de contenidos para Moodle. Utiliza Clustering y PLN para personalizar la experiencia de cada estudiante. Proyecto full stack activo con base de datos.</p>
-            <ul class="project__tech"><li>Machine Learning</li><li>NLP / PLN</li><li>Clustering</li><li>Moodle</li><li>Full Stack</li></ul>
+            <p class="project__desc">Listo Pues: un agente basado en LLM que atiende por WhatsApp Business API, agenda en Google Calendar y envía solicitudes de pago. Full stack en Next.js con Prisma y PostgreSQL.</p>
+            <ul class="project__tech"><li>Next.js</li><li>WhatsApp API</li><li>LLM</li><li>Google Calendar</li><li>PostgreSQL</li></ul>
           </div>
-          <figure class="project__visual" data-diagram="posgrado" aria-hidden="true"></figure>
+          <figure class="project__visual" data-diagram="listopues" aria-hidden="true"></figure>
         </article>
 
         <article class="project" data-project>
           <p class="project__index" aria-hidden="true">04</p>
           <div class="project__body" data-reveal>
-            <p class="project__meta"><span class="dot dot--py" aria-hidden="true"></span>Python</p>
+            <p class="project__meta"><span class="dot dot--dart" aria-hidden="true"></span>Flutter Web · Node.js — 2024, en producción</p>
             <h3 class="project__title">
-              <a class="project__link" href="https://github.com/dilanCimarChn/siscosed" target="_blank" rel="noopener noreferrer">Siscosed<span class="project__arrow" aria-hidden="true">↗</span></a>
+              <a class="project__link" data-cursor="ver repo ↗" href="https://github.com/dilanCimarChn/emi_sist" target="_blank" rel="noopener noreferrer">Sistema de gestión docente EMI<span class="project__arrow" aria-hidden="true">↗</span></a>
             </h3>
-            <p class="project__desc">Proyecto en Python con análisis de datos y automatización de procesos backend.</p>
-            <ul class="project__tech"><li>Python</li><li>Data</li><li>Automatización</li></ul>
-          </div>
-          <figure class="project__visual" data-diagram="siscosed" aria-hidden="true"></figure>
-        </article>
-
-        <article class="project" data-project>
-          <p class="project__index" aria-hidden="true">05</p>
-          <div class="project__body" data-reveal>
-            <p class="project__meta"><span class="dot dot--js" aria-hidden="true"></span>JavaScript</p>
-            <h3 class="project__title">
-              <a class="project__link" href="https://github.com/dilanCimarChn/emi_sist" target="_blank" rel="noopener noreferrer">EMI Sist<span class="project__arrow" aria-hidden="true">↗</span></a>
-            </h3>
-            <p class="project__desc">Sistema web institucional con alta actividad de desarrollo. Gestión de datos y módulos complejos.</p>
-            <ul class="project__tech"><li>Web App</li><li>JavaScript</li></ul>
+            <p class="project__desc">Desarrollado durante mi pasantía en Ingeniería de Sistemas de la EMI. Corre en servidores institucionales y lo usan entre 30 y 50 docentes en dos ciclos de evaluación al año.</p>
+            <ul class="project__tech"><li>Flutter Web</li><li>Node.js</li><li>En producción</li></ul>
           </div>
           <figure class="project__visual" data-diagram="emisist" aria-hidden="true"></figure>
         </article>
 
         <article class="project" data-project>
+          <p class="project__index" aria-hidden="true">05</p>
+          <div class="project__body" data-reveal>
+            <p class="project__meta"><span class="dot dot--api" aria-hidden="true"></span>Stellar · Web3 — 2026, 1.er lugar</p>
+            <h3 class="project__title">PrimerPaso</h3>
+            <p class="project__desc">Fintech sobre Stellar: préstamos respaldados por ahorros en USDC. Ganó el primer lugar en la categoría «Finanzas para Todos» del Ideatón Stellar Bolivia 2026.</p>
+            <ul class="project__tech"><li>Stellar</li><li>USDC</li><li>Web3</li></ul>
+          </div>
+          <figure class="project__visual" data-diagram="primerpaso" aria-hidden="true"></figure>
+        </article>
+
+        <article class="project" data-project>
           <p class="project__index" aria-hidden="true">06</p>
           <div class="project__body" data-reveal>
-            <p class="project__meta"><span class="dot dot--js" aria-hidden="true"></span>JavaScript</p>
-            <h3 class="project__title">
-              <a class="project__link" href="https://github.com/dilanCimarChn/ViajeSeguro" target="_blank" rel="noopener noreferrer">ViajeSeguro<span class="project__arrow" aria-hidden="true">↗</span></a>
-            </h3>
-            <p class="project__desc">App de seguridad en viajes con monitoreo en tiempo real y sistema de alertas. Interfaz intuitiva y funcional.</p>
-            <ul class="project__tech"><li>Safety App</li><li>Real-time</li><li>JavaScript</li></ul>
+            <p class="project__meta"><span class="dot dot--api" aria-hidden="true"></span>Stellar · Soroban — 2026, colaborativo</p>
+            <h3 class="project__title">MinerTrace</h3>
+            <p class="project__desc">Trazabilidad de minerales: registra y verifica su procedencia con contratos en Soroban sobre la red Stellar. Desplegado en Railway.</p>
+            <ul class="project__tech"><li>Soroban</li><li>Stellar</li><li>Railway</li></ul>
           </div>
-          <figure class="project__visual" data-diagram="viajeseguro" aria-hidden="true"></figure>
+          <figure class="project__visual" data-diagram="minertrace" aria-hidden="true"></figure>
         </article>
 
         <article class="project" data-project>
           <p class="project__index" aria-hidden="true">07</p>
           <div class="project__body" data-reveal>
-            <p class="project__meta"><span class="dot dot--js" aria-hidden="true"></span>JavaScript</p>
-            <h3 class="project__title">
-              <a class="project__link" href="https://github.com/dilanCimarChn/blog-discografias" target="_blank" rel="noopener noreferrer">Blog Discografías<span class="project__arrow" aria-hidden="true">↗</span></a>
-            </h3>
-            <p class="project__desc">Blog web completo con gestión de contenido musical y frontend en JavaScript.</p>
-            <ul class="project__tech"><li>Blog</li><li>JavaScript</li></ul>
+            <p class="project__meta"><span class="dot dot--dart" aria-hidden="true"></span>Flutter · WebXR — cliente</p>
+            <h3 class="project__title">Recorrido inmobiliario interactivo</h3>
+            <p class="project__desc">Experiencia inmobiliaria con Flutter y A-Frame/WebXR que se recorre con un gamepad. Demo entregada al cliente.</p>
+            <ul class="project__tech"><li>Flutter</li><li>A-Frame</li><li>WebXR</li><li>Gamepad API</li></ul>
           </div>
-          <figure class="project__visual" data-diagram="blog" aria-hidden="true"></figure>
+          <figure class="project__visual" data-diagram="webxr" aria-hidden="true"></figure>
         </article>
 
         <article class="project" data-project>
           <p class="project__index" aria-hidden="true">08</p>
           <div class="project__body" data-reveal>
-            <p class="project__meta"><span class="dot dot--dart" aria-hidden="true"></span>Dart / Flutter</p>
+            <p class="project__meta"><span class="dot dot--js" aria-hidden="true"></span>Angular · Firebase — 2025–2026</p>
             <h3 class="project__title">
-              <a class="project__link" href="https://github.com/dilanCimarChn/v_app" target="_blank" rel="noopener noreferrer">V App<span class="project__arrow" aria-hidden="true">↗</span></a>
+              <a class="project__link" data-cursor="ver repo ↗" href="https://github.com/the-consulting-academy-tca-lapaz" target="_blank" rel="noopener noreferrer">The Consulting Academy<span class="project__arrow" aria-hidden="true">↗</span></a>
             </h3>
-            <p class="project__desc">App móvil cross-platform con Flutter. iOS y Android desde una sola base de código, con UI cuidada.</p>
-            <ul class="project__tech"><li>Flutter</li><li>iOS</li><li>Android</li></ul>
+            <p class="project__desc">Migración del sitio institucional de TCA La Paz a Firebase Hosting y participación en una solución interna con Angular, TypeScript y Firebase.</p>
+            <ul class="project__tech"><li>Angular</li><li>TypeScript</li><li>Firebase</li></ul>
           </div>
-          <figure class="project__visual" data-diagram="vapp" aria-hidden="true"></figure>
+          <figure class="project__visual" data-diagram="tca" aria-hidden="true"></figure>
         </article>
+      </div>
 
-        <article class="project" data-project>
-          <p class="project__index" aria-hidden="true">09</p>
-          <div class="project__body" data-reveal>
-            <p class="project__meta"><span class="dot dot--dart" aria-hidden="true"></span>Dart / Flutter</p>
-            <h3 class="project__title">
-              <a class="project__link" href="https://github.com/dilanCimarChn/helios_app" target="_blank" rel="noopener noreferrer">Helios App<span class="project__arrow" aria-hidden="true">↗</span></a>
-            </h3>
-            <p class="project__desc">App móvil Dart con arquitectura limpia y componentes reutilizables.</p>
-            <ul class="project__tech"><li>Dart</li><li>Mobile</li></ul>
-          </div>
-          <figure class="project__visual" data-diagram="helios" aria-hidden="true"></figure>
-        </article>
+      <p class="projects__more" data-reveal>
+        Varios de estos proyectos son de clientes y su código es privado.
+        <a href="https://github.com/dilanCimarChn?tab=repositories" target="_blank" rel="noopener noreferrer" data-cursor="github ↗">Ver mis repositorios públicos en GitHub</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== Stack como respuesta de API ===================== -->
+  <section class="payload" id="payload" data-hud="Stack" aria-labelledby="payload-title">
+    <div class="shell payload__inner">
+      <div class="payload__intro">
+        <p class="eyebrow">Si mi stack fuera un endpoint</p>
+        <h2 class="payload__title" id="payload-title">Esto es lo que respondería.</h2>
+        <p class="payload__text">Paso el día conectando sistemas, así que aquí va lo que uso en el formato que mejor conozco. Baja para recibir la respuesta.</p>
+      </div>
+
+      <div class="client" role="figure" aria-label="Respuesta JSON con mi stack">
+        <div class="client__bar">
+          <span class="client__method">GET</span>
+          <span class="client__url">/v1/dilan/stack</span>
+          <span class="client__send" aria-hidden="true"></span>
+        </div>
+        <div class="client__meta" aria-hidden="true">
+          <span>Status <b class="client__status" data-status>—</b></span>
+          <span>Time <b data-time>0 ms</b></span>
+          <span>Size <b>1.1 KB</b></span>
+          <span class="client__type">application/json</span>
+        </div>
+        <pre class="client__code"><code><span class="ln"><span class="ln__n">01</span><span class="ln__c"><span class="j-p">{</span></span></span>
+<span class="ln"><span class="ln__n">02</span><span class="ln__c">  <span class="j-k">"name"</span><span class="j-p">: </span><span class="j-s">"Dilan Cimar Choque Nina"</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">03</span><span class="ln__c">  <span class="j-k">"role"</span><span class="j-p">: </span><span class="j-s">"Full Stack, Backend e IA"</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">04</span><span class="ln__c">  <span class="j-k">"location"</span><span class="j-p">: </span><span class="j-s">"La Paz, Bolivia"</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">05</span><span class="ln__c">  <span class="j-k">"available"</span><span class="j-p">: </span><span class="j-b">true</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">06</span><span class="ln__c">  <span class="j-k">"backend"</span><span class="j-p">: </span><span class="j-p">[</span><span class="j-s">"Python"</span><span class="j-p">, </span><span class="j-s">"Django"</span><span class="j-p">, </span><span class="j-s">"FastAPI"</span><span class="j-p">, </span><span class="j-s">"Node.js"</span><span class="j-p">]</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">07</span><span class="ln__c">  <span class="j-k">"apis"</span><span class="j-p">: </span><span class="j-p">[</span><span class="j-s">"REST"</span><span class="j-p">, </span><span class="j-s">"Webhooks"</span><span class="j-p">, </span><span class="j-s">"JWT"</span><span class="j-p">]</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">08</span><span class="ln__c">  <span class="j-k">"data"</span><span class="j-p">: </span><span class="j-p">[</span><span class="j-s">"MySQL"</span><span class="j-p">, </span><span class="j-s">"PostgreSQL"</span><span class="j-p">, </span><span class="j-s">"Prisma"</span><span class="j-p">]</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">09</span><span class="ln__c">  <span class="j-k">"frontend"</span><span class="j-p">: </span><span class="j-p">[</span><span class="j-s">"React"</span><span class="j-p">, </span><span class="j-s">"TypeScript"</span><span class="j-p">, </span><span class="j-s">"Next.js"</span><span class="j-p">, </span><span class="j-s">"Angular"</span><span class="j-p">, </span><span class="j-s">"Flutter"</span><span class="j-p">]</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">10</span><span class="ln__c">  <span class="j-k">"ai"</span><span class="j-p">: </span><span class="j-p">[</span><span class="j-s">"LLM"</span><span class="j-p">, </span><span class="j-s">"SBERT"</span><span class="j-p">, </span><span class="j-s">"WhisperX"</span><span class="j-p">, </span><span class="j-s">"pyannote"</span><span class="j-p">, </span><span class="j-s">"OCR"</span><span class="j-p">]</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">11</span><span class="ln__c">  <span class="j-k">"deploy"</span><span class="j-p">: </span><span class="j-p">[</span><span class="j-s">"Docker"</span><span class="j-p">, </span><span class="j-s">"Nginx"</span><span class="j-p">, </span><span class="j-s">"Firebase"</span><span class="j-p">, </span><span class="j-s">"Railway"</span><span class="j-p">]</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">12</span><span class="ln__c">  <span class="j-k">"automation"</span><span class="j-p">: </span><span class="j-p">[</span><span class="j-s">"n8n"</span><span class="j-p">, </span><span class="j-s">"Make"</span><span class="j-p">]</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">13</span><span class="ln__c">  <span class="j-k">"web3"</span><span class="j-p">: </span><span class="j-p">[</span><span class="j-s">"Stellar"</span><span class="j-p">, </span><span class="j-s">"Soroban"</span><span class="j-p">]</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">14</span><span class="ln__c">  <span class="j-k">"in_production"</span><span class="j-p">: { </span><span class="j-k">"users"</span><span class="j-p">: </span><span class="j-s">"30–50 docentes"</span><span class="j-p">,</span> <span class="j-k">"since"</span><span class="j-p">: </span><span class="j-n">2024</span><span class="j-p"> }</span><span class="j-p">,</span></span></span>
+<span class="ln"><span class="ln__n">15</span><span class="ln__c">  <span class="j-k">"certified"</span><span class="j-p">: </span><span class="j-s">"Azure AI Apps and Agents Developer"</span></span></span>
+<span class="ln"><span class="ln__n">16</span><span class="ln__c"><span class="j-p">}</span></span></span></code></pre>
       </div>
     </div>
   </section>
 
   <div class="connector" data-connector aria-hidden="true">
     <span class="connector__line"></span>
-    <span class="connector__label">Esto es lo que puedo construir</span>
+    <span class="connector__label">Esto es lo que puedo construir para ti</span>
   </div>
 
-  <section class="section" id="services">
+  <!-- ===================== Servicios (losa blanca) ===================== -->
+  <section class="section section--light" id="services" data-hud="Servicios">
     <div class="shell">
       <div class="section__head" data-reveal>
-        <span class="section__num">03</span>
+        <span class="section__num">04</span>
         <h2 class="section__title">Qué ofrezco</h2>
         <span class="section__rule"></span>
       </div>
 
       <div class="services">
-        <article class="service" data-service data-reveal>
+        <article class="service" data-service>
           <p class="service__num" aria-hidden="true">01</p>
           <p class="service__icon" aria-hidden="true">API</p>
-          <h3 class="service__title">Backend, APIs e Integraciones</h3>
-          <p class="service__desc">Diseño de APIs REST, webhooks y automatizaciones con Python y JavaScript. Conecto tu sistema con pasarelas de pago, WhatsApp, calendarios y modelos de IA. Bases de datos MySQL/SQL.</p>
+          <h3 class="service__title">Backend, APIs e integraciones</h3>
+          <p class="service__desc">APIs REST con Django, FastAPI o Node.js. Conecto tu sistema con WhatsApp, calendarios, pagos y modelos de lenguaje, sobre MySQL o PostgreSQL.</p>
           <span class="service__line" aria-hidden="true"></span>
         </article>
-        <article class="service" data-service data-reveal>
+        <article class="service" data-service>
           <p class="service__num" aria-hidden="true">02</p>
-          <p class="service__icon" aria-hidden="true">&lt;/&gt;</p>
-          <h3 class="service__title">Desarrollo Web Full Stack</h3>
-          <p class="service__desc">Apps web completas con Angular y TypeScript (también React + Vite) en el frontend, backend en Node.js o Python, y base de datos MySQL. Desde el diseño hasta el deploy.</p>
+          <p class="service__icon" aria-hidden="true">IA</p>
+          <h3 class="service__title">IA aplicada</h3>
+          <p class="service__desc">Agentes con LLM que atienden y venden, búsqueda semántica sobre tus documentos, OCR y transcripción de audio con separación de hablantes.</p>
           <span class="service__line" aria-hidden="true"></span>
         </article>
-        <article class="service" data-service data-reveal>
+        <article class="service" data-service>
           <p class="service__num" aria-hidden="true">03</p>
-          <p class="service__icon" aria-hidden="true">APP</p>
-          <h3 class="service__title">Apps Móviles e IA</h3>
-          <p class="service__desc">Aplicaciones iOS y Android con Flutter y Dart desde una sola base de código. Y sistemas inteligentes: Machine Learning y NLP aplicados a recomendaciones, clasificación y análisis de datos.</p>
+          <p class="service__icon" aria-hidden="true">&lt;/&gt;</p>
+          <h3 class="service__title">Web full stack y automatización</h3>
+          <p class="service__desc">Aplicaciones con React, TypeScript y Next.js, desplegadas con Docker y Nginx. Automatizo procesos repetitivos con n8n y Make.</p>
           <span class="service__line" aria-hidden="true"></span>
         </article>
       </div>
@@ -406,17 +547,30 @@
     <span class="connector__label">Construyamos algo</span>
   </div>
 
-  <section class="section section--alt contact" id="contact">
+  <!-- ===================== Contacto ===================== -->
+  <section class="section contact" id="contact" data-hud="Contacto">
     <canvas class="contact__canvas" id="contact-canvas" role="presentation" aria-hidden="true"></canvas>
-    <p class="contact__watermark" aria-hidden="true">CONTACT</p>
+    <p class="contact__watermark" aria-hidden="true">CONTACTO</p>
     <div class="shell contact__inner">
       <p class="eyebrow contact__label" data-reveal>¿Tienes un proyecto?</p>
-      <h2 class="contact__title" data-reveal>Hablemos.</h2>
-      <p class="contact__sub" data-reveal>Disponible para proyectos freelance, colaboraciones y nuevas oportunidades como desarrollador full stack.</p>
+      <h2 class="contact__title">Hablemos.</h2>
+      <p class="contact__sub" data-reveal>Disponible para proyectos freelance, colaboraciones y puestos como desarrollador full stack, backend o de IA. Respondo en español.</p>
       <div class="contact__links" data-reveal>
-        <a href="https://github.com/dilanCimarChn" target="_blank" rel="noopener noreferrer" class="contact__link">
+        <a href="mailto:dilancimarchn@gmail.com" class="contact__link contact__link--primary" data-magnetic data-cursor="escribir">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          dilancimarchn@gmail.com
+        </a>
+        <a href="https://www.linkedin.com/in/dilan-cimar-choque-nina-developer/" target="_blank" rel="noopener noreferrer" class="contact__link" data-magnetic data-cursor="linkedin ↗">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/dilanCimarChn" target="_blank" rel="noopener noreferrer" class="contact__link" data-magnetic data-cursor="github ↗">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-          github.com/dilanCimarChn
+          GitHub
+        </a>
+        <a href="https://wa.me/59178795918" target="_blank" rel="noopener noreferrer" class="contact__link" data-magnetic data-cursor="whatsapp ↗">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zM20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.42z"/></svg>
+          WhatsApp
         </a>
       </div>
     </div>
@@ -425,8 +579,8 @@
 </main>
 
 <footer class="footer">
-  <p>© 2026 DilanC ChN — Full Stack Developer</p>
-  <p>Python · JavaScript · APIs · Integración · Angular · React · Flutter</p>
+  <p>© 2026 Dilan Cimar Choque Nina</p>
+  <p>La Paz, Bolivia — Full Stack, Backend e IA</p>
 </footer>
 
 <script type="importmap">
@@ -438,6 +592,9 @@
 </script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" defer></script>
 <script type="module" src="assets/js/main.js"></script>
 </body>
 </html>

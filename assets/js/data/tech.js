@@ -4,11 +4,11 @@
  */
 
 export const GROUP_COLORS = {
-  backend:  0x4fffb0,
-  data:     0x39d99a,
-  frontend: 0x9fb6cc,
-  mobile:   0xbfd2e2,
-  ai:       0x4aa8ff,
+  backend:  0xeeeee9,
+  data:     0x8b918e,
+  frontend: 0xc9cecb,
+  mobile:   0x8b918e,
+  ai:       0x1ed28a,
 };
 
 /** Capas de la reorganización (fase 4-5): datos abajo, IA arriba. */
@@ -26,7 +26,7 @@ export const TECH_NODES = [
   { id: 'node',    label: 'Node',    group: 'backend',  shape: 'box'   },
   { id: 'js',      label: 'JS/TS',   group: 'backend',  shape: 'box'   },
   { id: 'sql',     label: 'SQL',     group: 'data',     shape: 'cyl'   },
-  { id: 'angular', label: 'Angular', group: 'frontend', shape: 'tetra' },
+  { id: 'django',  label: 'Django',  group: 'backend',  shape: 'box'   },
   { id: 'react',   label: 'React',   group: 'frontend', shape: 'tetra' },
   { id: 'flutter', label: 'Flutter', group: 'mobile',   shape: 'tetra' },
   { id: 'ai',      label: 'IA',      group: 'ai',       shape: 'octa'  },

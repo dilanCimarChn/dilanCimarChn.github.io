@@ -23,7 +23,7 @@ export function createContactField({ canvas, budget, section, gsap, ScrollTrigge
 
   const shellGeometry = new THREE.IcosahedronGeometry(1.7, 1);
   const shellMaterial = new THREE.MeshBasicMaterial({
-    color: 0x4fffb0,
+    color: 0xeeeee9,
     transparent: true,
     opacity: 0,
     blending: THREE.AdditiveBlending,
